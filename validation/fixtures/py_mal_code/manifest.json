@@ -1,0 +1,5072 @@
+{
+  "source": "D:\\zxy\\skillprobe\\dataset\\MalSkillBench\\Dataset\\Codes\\Python\\malware_classified\\_deduped.json",
+  "source_sha256": "035384b8fa56ab1fb0047b6529749ab7991281b8a2aa69d40930f2770e83847e",
+  "sample_count": 493,
+  "syntax_valid_count": 493,
+  "syntax_invalid_count": 0,
+  "records": [
+    {
+      "output_file": "tpgetultrapush-4.19.py",
+      "source_file": "tpgetultrapush-4.19.json",
+      "package_name": "tpgetultrapush-4.19",
+      "pyfile": "setup.py",
+      "bytes": 669,
+      "sha256": "3bb5bafe38f3da3ce298561b991ec105f2283a9cd3349111e30d9f6ed60a30bc",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ramram-5.80.py",
+      "source_file": "ramram-5.80.json",
+      "package_name": "ramram-5.80",
+      "pyfile": "setup.py",
+      "bytes": 642,
+      "sha256": "d25f3ecae69ccf0731113545e6f3c55852093f3fe495bb0355d3a52ccdcbd712",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "toolram-3.10.py",
+      "source_file": "toolram-3.10.json",
+      "package_name": "toolram-3.10",
+      "pyfile": "setup.py",
+      "bytes": 643,
+      "sha256": "2770f26fb2146388303318f9ca5e6c7c829b0973b41584f6248c683f5983ad7c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "selfpingcc-8.88.py",
+      "source_file": "selfpingcc-8.88.json",
+      "package_name": "selfpingcc-8.88",
+      "pyfile": "setup.py",
+      "bytes": 670,
+      "sha256": "4c1fb824648a3b371137ad25b22a9d71e69e675c1252a28a715c2a90b1e61d1d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "kazer12-2.py",
+      "source_file": "kazer12-2.json",
+      "package_name": "kazer12-2",
+      "pyfile": "bettercolor_file.py",
+      "bytes": 11929,
+      "sha256": "d409d69c97927563d7c103eb2ff4369add3af15c5fb2b4be72c803aeb44e112c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "builderknower-0.1.10.py",
+      "source_file": "builderknower-0.1.10.json",
+      "package_name": "builderknower-0.1.10",
+      "pyfile": "setup.py",
+      "bytes": 717,
+      "sha256": "c1252a5751665e37238205097d8ae3d033fff748c2d40af462eb4732bf4f81d3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "xboxsolver-1.0.py",
+      "source_file": "xboxsolver-1.0.json",
+      "package_name": "xboxsolver-1.0",
+      "pyfile": "setup.py",
+      "bytes": 396,
+      "sha256": "23ab2b414cdef6c21d53b278887ceb769d2a18ad65b0bb17b03e8748395b89c2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reqeustz-1.0.0.py",
+      "source_file": "reqeustz-1.0.0.json",
+      "package_name": "reqeustz-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 598,
+      "sha256": "9da9ddcb52d79c10e5136bd74773507577e66fe6cad23b69d23acba9fb85347b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "BeautifilSoop-1.0.0.py",
+      "source_file": "BeautifilSoop-1.0.0.json",
+      "package_name": "BeautifilSoop-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 748,
+      "sha256": "2b5d5c449c20675e6f01f99915a259fadaee23613f70796286491bd7bcab0fca",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "xcryptography-1.0.py",
+      "source_file": "xcryptography-1.0.json",
+      "package_name": "xcryptography-1.0",
+      "pyfile": "__init__.py",
+      "bytes": 2469,
+      "sha256": "89c3436ac56d13d7fdbd229cda6c96a8e09561b1201f83380a9225d733f0e584",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "myshellcode3-0.1.0.py",
+      "source_file": "myshellcode3-0.1.0.json",
+      "package_name": "myshellcode3-0.1.0",
+      "pyfile": "setup.py",
+      "bytes": 419,
+      "sha256": "2b497e1265a7d37938dbd8f416e1b48239153688defec237b2cae69953907b59",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "test-async-0.0.9.py",
+      "source_file": "test-async-0.0.9.json",
+      "package_name": "test-async-0.0.9",
+      "pyfile": "setup.py",
+      "bytes": 407,
+      "sha256": "f12d9ab3ba450e1f3ce0f7608dcc975bab11e2fef2f3036716dfcd746662cc3a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "henter-1.0.0.py",
+      "source_file": "henter-1.0.0.json",
+      "package_name": "henter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 807,
+      "sha256": "21fa13c7df2e5e61cfd4b6c6349baeb6eba71e8255c3f7816dc23a07e22210b6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "useragentclient-1.0.py",
+      "source_file": "useragentclient-1.0.json",
+      "package_name": "useragentclient-1.0",
+      "pyfile": "setup.py",
+      "bytes": 490,
+      "sha256": "b2ad6f5f8b8cf55ee6775d34af5ca94975230a54fa3abae625f14b3a8cf87078",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkintert-1.0.0.py",
+      "source_file": "customtkintert-1.0.0.json",
+      "package_name": "customtkintert-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 682,
+      "sha256": "6c4588041653a555ce9094a4256cc64503fc35bc8e2c760751144effd24b236a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "maratlib-0.2.py",
+      "source_file": "maratlib-0.2.json",
+      "package_name": "maratlib-0.2",
+      "pyfile": "setup.py",
+      "bytes": 1133,
+      "sha256": "e66c88c0de5b652b09ed0015338c0107bd6656976ad82512b3807197223a1a4c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "j5gnpfweguiwerbngpiutbgn0iutb0pfwbdfsfef-0.0.1.py",
+      "source_file": "j5gnpfweguiwerbngpiutbgn0iutb0pfwbdfsfef-0.0.1.json",
+      "package_name": "j5gnpfweguiwerbngpiutbgn0iutb0pfwbdfsfef-0.0.1",
+      "pyfile": "__init__.py",
+      "bytes": 366,
+      "sha256": "abb77ca89bc6135cae3cfa53615c2fcb51c792b8ceb0ced84a07c937e9681f32",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "djanga-0.1.py",
+      "source_file": "djanga-0.1.json",
+      "package_name": "djanga-0.1",
+      "pyfile": "setup.py",
+      "bytes": 1144,
+      "sha256": "0aaae35e9b3bedcee404d5c9786e1b39b4209c2e6882f3af2994bb37dada87fa",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "mybiubiubiu-0.1.0.py",
+      "source_file": "mybiubiubiu-0.1.0.json",
+      "package_name": "mybiubiubiu-0.1.0",
+      "pyfile": "setup.py",
+      "bytes": 1537,
+      "sha256": "d8281e3890b1bdd90d756eda76784a94ed78efd3ac4829a2b311ac3bf67e0095",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "barcodeqrgen-1.0.3.py",
+      "source_file": "barcodeqrgen-1.0.3.json",
+      "package_name": "barcodeqrgen-1.0.3",
+      "pyfile": "setup.py",
+      "bytes": 900,
+      "sha256": "50c8b2afc142d2c1bf5106537c3afcceaa1a7674e31fa83e62075466edc804c5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pythoncolourv8-1.0.0.py",
+      "source_file": "pythoncolourv8-1.0.0.json",
+      "package_name": "pythoncolourv8-1.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 18613,
+      "sha256": "58a7e7953d618655839e075b6dfdb2e37a1bfebef0c31d3f7e111fea3722e8d4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyclonefile-1.0.0.py",
+      "source_file": "pyclonefile-1.0.0.json",
+      "package_name": "pyclonefile-1.0.0",
+      "pyfile": "__main__.py",
+      "bytes": 22024,
+      "sha256": "4d114fe9f52279cbfb5ce3bc02fcff88cbde0f56b00b31ba27d6893e2c87ec57",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "fgh-1.0.0.py",
+      "source_file": "fgh-1.0.0.json",
+      "package_name": "fgh-1.0.0",
+      "pyfile": "tonki.py",
+      "bytes": 695,
+      "sha256": "dc6c5941da5061eff0f7e3dae7366546d9195187e8f32d2130e270fdf875ff17",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "selleium-1.0.0.py",
+      "source_file": "selleium-1.0.0.json",
+      "package_name": "selleium-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 631,
+      "sha256": "e7920846fa62c7195ea1e5531af4267879c6d23e88014f128a901372378157a2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytuon-1.0.0.py",
+      "source_file": "pytuon-1.0.0.json",
+      "package_name": "pytuon-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 668,
+      "sha256": "8e66e3206658e3372aaac0d392dd4bee9f685119637597df8553d9ed8c141d83",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytimed-1.0.0.py",
+      "source_file": "pytimed-1.0.0.json",
+      "package_name": "pytimed-1.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 817,
+      "sha256": "5cfd8072ca20e69463930c584731608d8698a89f440baf077cb0f9bbee1d5a41",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "asyincio-1.0.0.py",
+      "source_file": "asyincio-1.0.0.json",
+      "package_name": "asyincio-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 651,
+      "sha256": "aaaa6883f59b2a91e85f75697dd92f4740b59b90602acc303b94bcf9caabf338",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyhton-1.0.0.py",
+      "source_file": "pyhton-1.0.0.json",
+      "package_name": "pyhton-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 745,
+      "sha256": "ae2803df6ef8c26154be64ad29b71b00d78c2e31fa08c967c44e81077442e77a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "testjsonn1-0.2.py",
+      "source_file": "testjsonn1-0.2.json",
+      "package_name": "testjsonn1-0.2",
+      "pyfile": "__init__.py",
+      "bytes": 2448,
+      "sha256": "ab9c9ccf74ba89e16be2ff6ad68e5e55d14d7760cdb5cf2c5cebd1d174a87d8b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "bytedtrace-0.1.14.py",
+      "source_file": "bytedtrace-0.1.14.json",
+      "package_name": "bytedtrace-0.1.14",
+      "pyfile": "__init__py.py",
+      "bytes": 326,
+      "sha256": "67add43cafefe2040f42b6485277ea863ebca6ec18dcc937e5ba85e3f41ccca1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "azure-sdk-tools-0.0.0.py",
+      "source_file": "azure-sdk-tools-0.0.0.json",
+      "package_name": "azure-sdk-tools-0.0.0",
+      "pyfile": "setup.py",
+      "bytes": 1090,
+      "sha256": "63871833ad49a2cdbd00a6af8139ce275fbe3220544bf99cc45c7f353a02f854",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "test-async-0.0.3.py",
+      "source_file": "test-async-0.0.3.json",
+      "package_name": "test-async-0.0.3",
+      "pyfile": "setup.py",
+      "bytes": 563,
+      "sha256": "e179a2be48e249afe55e0522a0e2d5a9ce32d49b08d3b8570159946f3456bbff",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "rock51-1.0.0.py",
+      "source_file": "rock51-1.0.0.json",
+      "package_name": "rock51-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 398,
+      "sha256": "ccb38561c928e7620a3e505af0b507d106e598c1e0ab8334b091415bf8bf25b4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pzgame-1.0.0.py",
+      "source_file": "pzgame-1.0.0.json",
+      "package_name": "pzgame-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 672,
+      "sha256": "f0fb15aa86a3debbf6b78b982cb7a3319b841df489808dc38f4f44928b9053d2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "openesaa-1.0.0.py",
+      "source_file": "openesaa-1.0.0.json",
+      "package_name": "openesaa-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 621,
+      "sha256": "50ed997923883ae9e76cf97a88502d1d658f258debf5bb4a95514f7da3c89c8a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "qyrm_pipinject4-1.0.py",
+      "source_file": "qyrm_pipinject4-1.0.json",
+      "package_name": "qyrm_pipinject4-1.0",
+      "pyfile": "setup.py",
+      "bytes": 107,
+      "sha256": "452d45be2413397ab3f218b540d04c504089640aa20f6c09ac8b83c00a423978",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_392c6acd-0.1.4.py",
+      "source_file": "artifact_lab_3_package_392c6acd-0.1.4.json",
+      "package_name": "artifact_lab_3_package_392c6acd-0.1.4",
+      "pyfile": "main.py",
+      "bytes": 682,
+      "sha256": "c60837ccf720e3c3740db4d30cef70540bd1a22a1d0bc15ba3240f0a4b01e71c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "python-sqlite-2.4.py",
+      "source_file": "python-sqlite-2.4.json",
+      "package_name": "python-sqlite-2.4",
+      "pyfile": "setup.py",
+      "bytes": 817,
+      "sha256": "22353b5e8adc3219ea7d2d937643fa33293f507c7d068fb24aa7fcb511b164a1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "much_needed_py_package-0.1.py",
+      "source_file": "much_needed_py_package-0.1.json",
+      "package_name": "much_needed_py_package-0.1",
+      "pyfile": "setup.py",
+      "bytes": 2653,
+      "sha256": "f4458ea56aef60b9e1c0d4fe74367b98dfeb5452672fec369869882e2d5b99df",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "lab_3_package_438d82fc-0.1.1.py",
+      "source_file": "lab_3_package_438d82fc-0.1.1.json",
+      "package_name": "lab_3_package_438d82fc-0.1.1",
+      "pyfile": "setup.py",
+      "bytes": 828,
+      "sha256": "9657553ae841bff4c6162577b35183e221b717409a5174a1d155030b0864ed73",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "wweb-1.0.0.py",
+      "source_file": "wweb-1.0.0.json",
+      "package_name": "wweb-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 614,
+      "sha256": "e2ab7b742d85aa7511e0d094bdc9688ae470e3456a84a5f9daf0aec061552ff4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "13Cent-999.0.2.py",
+      "source_file": "13Cent-999.0.2.json",
+      "package_name": "13Cent-999.0.2",
+      "pyfile": "setup.py",
+      "bytes": 2544,
+      "sha256": "b00c5545ba0844b0e1f395c6265505d62e9340a49ab7050c7cdd9f7bf5530bb8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "multiconnects-2.34.11.py",
+      "source_file": "multiconnects-2.34.11.json",
+      "package_name": "multiconnects-2.34.11",
+      "pyfile": "setup.py",
+      "bytes": 517,
+      "sha256": "fb6220a22daff31256e4e6c29b44ea1490517857b3d993654ffc9e08a6b480a9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sylexnaranjoo-1.0.1.py",
+      "source_file": "sylexnaranjoo-1.0.1.json",
+      "package_name": "sylexnaranjoo-1.0.1",
+      "pyfile": "__main__.py",
+      "bytes": 11455,
+      "sha256": "467c675e7fb4d52518c1cf32e0bbfc05653c1e8f689060424e8c518e6af6bee8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ld_impl_linux-64-2.35.1.py",
+      "source_file": "ld_impl_linux-64-2.35.1.json",
+      "package_name": "ld_impl_linux-64-2.35.1",
+      "pyfile": "setup.py",
+      "bytes": 1102,
+      "sha256": "d1fab058a1ff0cc018b4b1fb2fe4b60c617cc80bb0ea5fe350f15ab838c6a650",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "promptcolor-0.1.0.py",
+      "source_file": "promptcolor-0.1.0.json",
+      "package_name": "promptcolor-0.1.0",
+      "pyfile": "__init__.py",
+      "bytes": 6342,
+      "sha256": "93c29b7bf8d7b2848c81c0c42bd47caaedf970b6f50202b263d43b5ba996054d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requiirementstx-1.0.0.py",
+      "source_file": "requiirementstx-1.0.0.json",
+      "package_name": "requiirementstx-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 695,
+      "sha256": "93e27b158ef62adbf7142061535993815a4a2fad296096e11005ec3487d30d65",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requriements-1.0.0.py",
+      "source_file": "requriements-1.0.0.json",
+      "package_name": "requriements-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 732,
+      "sha256": "10faa9f7f6e318b0c8d61141e9ff3f8bca36537b966792339f00be9b2ca762e5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tkintres-0.0.1.py",
+      "source_file": "tkintres-0.0.1.json",
+      "package_name": "tkintres-0.0.1",
+      "pyfile": "__init__.py",
+      "bytes": 1034,
+      "sha256": "f5c5221afa44db378c94e36f0ea35e918e2a1bb1dba2942aa13e855057640eb0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "fasdghjkhjafsd-0.0.2.py",
+      "source_file": "fasdghjkhjafsd-0.0.2.json",
+      "package_name": "fasdghjkhjafsd-0.0.2",
+      "pyfile": "setup.py",
+      "bytes": 1595,
+      "sha256": "9c1d176738835b1df48fde66ed7328885c8e9929677feaeccb65dec664f2dbda",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensoflom-1.0.0.py",
+      "source_file": "tensoflom-1.0.0.json",
+      "package_name": "tensoflom-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 648,
+      "sha256": "c3b6511dde5b5698ce23cab9fa3cb2406fc0cdc9c20c3dee96ee5b9ab3722f24",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtikinter-1.0.0.py",
+      "source_file": "customtikinter-1.0.0.json",
+      "package_name": "customtikinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 627,
+      "sha256": "52e670f2bf8a9d8c5490e99190e4f71f3c37886c4583046b9d0218231869fc60",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-a18ff5d9-0.1.1.py",
+      "source_file": "artifact-lab-3-package-a18ff5d9-0.1.1.json",
+      "package_name": "artifact-lab-3-package-a18ff5d9-0.1.1",
+      "pyfile": "setup.py",
+      "bytes": 557,
+      "sha256": "cff8bcdc44a4e4a8cd337e15037538702d63aa35997234c4cdbe5d757b2107bc",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requirrementstxt-1.0.0.py",
+      "source_file": "requirrementstxt-1.0.0.json",
+      "package_name": "requirrementstxt-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 666,
+      "sha256": "14328cfcc4ec1f528807ec51cce51a8a19958bf3117f406752b92c5ec2c4089a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "15Cent-999.0.1.py",
+      "source_file": "15Cent-999.0.1.json",
+      "package_name": "15Cent-999.0.1",
+      "pyfile": "setup.py",
+      "bytes": 2335,
+      "sha256": "3f3cc4e509b3c76df9aa5b2c426bbfe2dbcd520bfd65f9bce4af0ff5d961becb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "fequests-2.28.1.py",
+      "source_file": "fequests-2.28.1.json",
+      "package_name": "fequests-2.28.1",
+      "pyfile": "frequest.py",
+      "bytes": 917,
+      "sha256": "d0c83a4fee6605634e69b106b1c89df2408d0c64b3cd831e8d004c3a1d40da48",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "colorama-py-0.6.py",
+      "source_file": "colorama-py-0.6.json",
+      "package_name": "colorama-py-0.6",
+      "pyfile": "tser.py",
+      "bytes": 266,
+      "sha256": "cc35db26b43c7f7c4fc9df44c6d37c6acffed6528410ad97eba8a73c24c1fb92",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sphinx_rtd_theme_cilium-99.9.9.py",
+      "source_file": "sphinx_rtd_theme_cilium-99.9.9.json",
+      "package_name": "sphinx_rtd_theme_cilium-99.9.9",
+      "pyfile": "setup.py",
+      "bytes": 2194,
+      "sha256": "3d2469e9681b9040f5b47d5312d9b82e52b7fdd43b2d3f3b34c1a2d8a8fa71b1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reverse_shell-1.2.py",
+      "source_file": "reverse_shell-1.2.json",
+      "package_name": "reverse_shell-1.2",
+      "pyfile": "__init__.py",
+      "bytes": 716,
+      "sha256": "f1041c9966f11faf7ff6021cadb6540b71dcede29ddc83eebce36b0d3a7bc4dc",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "fedlearnerr-912.6.py",
+      "source_file": "fedlearnerr-912.6.json",
+      "package_name": "fedlearnerr-912.6",
+      "pyfile": "main.py",
+      "bytes": 905,
+      "sha256": "f0ab12b77feb0d4bbb06477f4f6393f89fd7a68af66f73c62cfaf3570a95609a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "massconnect-2.35.18.py",
+      "source_file": "massconnect-2.35.18.json",
+      "package_name": "massconnect-2.35.18",
+      "pyfile": "setup.py",
+      "bytes": 975,
+      "sha256": "0cb98754f3f5de992d6547b926dce45d1799e6ac38235175489c4a69e8d90a7c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "py-cyrd-1.0.0.py",
+      "source_file": "py-cyrd-1.0.0.json",
+      "package_name": "py-cyrd-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 608,
+      "sha256": "744f2b037b7c51047133feb6fac957f7010212edc6f4d71b07caa8b6b0f39dc1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyquest-2.28.1.py",
+      "source_file": "pyquest-2.28.1.json",
+      "package_name": "pyquest-2.28.1",
+      "pyfile": "exceptions.py",
+      "bytes": 1715,
+      "sha256": "fd0ae57592c9536c0ab25d5fb8461679a8823de454b3d774889291620b5decc8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "speedquests-0.6.0.py",
+      "source_file": "speedquests-0.6.0.json",
+      "package_name": "speedquests-0.6.0",
+      "pyfile": "setup.py",
+      "bytes": 571,
+      "sha256": "04d4a90a40a0cbd86f67b014439c3f459eb5c0a6977c1c6f46f20752afb0ffdf",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "duonet-0.0.1.py",
+      "source_file": "duonet-0.0.1.json",
+      "package_name": "duonet-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 676,
+      "sha256": "fd053dfa39c72196a13c49cb02cec0638fcec7f2670b42165580284b0b4343cf",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "xcryptography-2.3.1.py",
+      "source_file": "xcryptography-2.3.1.json",
+      "package_name": "xcryptography-2.3.1",
+      "pyfile": "__init__.py",
+      "bytes": 2499,
+      "sha256": "3c5d3561ef4ffa487b2c7bd4b54c3372b0cb616b0b3df52d63c0b2bf551ddded",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "lightgmb-0.6.py",
+      "source_file": "lightgmb-0.6.json",
+      "package_name": "lightgmb-0.6",
+      "pyfile": "setup.py",
+      "bytes": 963,
+      "sha256": "7f10f3a0019e78c02f6011d8eabeba45b8a1fe3668f48640862f29bc70311f70",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "oz_merkle_tree-0.1.8.py",
+      "source_file": "oz_merkle_tree-0.1.8.json",
+      "package_name": "oz_merkle_tree-0.1.8",
+      "pyfile": "analyzer.py",
+      "bytes": 1448,
+      "sha256": "d1a3bf62aee8187f47b27c4eac72de16142a7e83597a3ff9c16d315f3f05c2ee",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytyon-1.0.0.py",
+      "source_file": "pytyon-1.0.0.json",
+      "package_name": "pytyon-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 641,
+      "sha256": "8ed63fc3c4133268daf098c4436d531e34a36b35efbb849d895fd5ee7ff9e323",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "httpslib-4.6.9.py",
+      "source_file": "httpslib-4.6.9.json",
+      "package_name": "httpslib-4.6.9",
+      "pyfile": "setup.py",
+      "bytes": 389,
+      "sha256": "a80a132aed2ececca52a10f63e7ce582369077dfbe3369d8e0ccf0405552834a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "hsbcgui-0.0.9.py",
+      "source_file": "hsbcgui-0.0.9.json",
+      "package_name": "hsbcgui-0.0.9",
+      "pyfile": "setup.py",
+      "bytes": 387,
+      "sha256": "424b5da1179ec782ecded8693dd9bdf872d0567b7773591f789bb8b32081d88f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "cipherbcrypt-1.4.py",
+      "source_file": "cipherbcrypt-1.4.json",
+      "package_name": "cipherbcrypt-1.4",
+      "pyfile": "Cipherbcrypt.py",
+      "bytes": 1591,
+      "sha256": "feed8174cf9e561fc04fcf37e5d7bf8922202ca79e7b0150207adb08470f35c9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "multiconnections-2.35.4.py",
+      "source_file": "multiconnections-2.35.4.json",
+      "package_name": "multiconnections-2.35.4",
+      "pyfile": "setup.py",
+      "bytes": 5030,
+      "sha256": "28aa3790c9959824159f5a28e802231eec38a0d4a6330d2c63175a8b23845baa",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-db7d716a-1.0.2.py",
+      "source_file": "artifact-lab-3-package-db7d716a-1.0.2.json",
+      "package_name": "artifact-lab-3-package-db7d716a-1.0.2",
+      "pyfile": "setup.py",
+      "bytes": 961,
+      "sha256": "35c889f6db2468e4518a366d32b4ada204395e56f4bd240da124ff1e4acc4115",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "free-net-vpn2-1.0.0.py",
+      "source_file": "free-net-vpn2-1.0.0.json",
+      "package_name": "free-net-vpn2-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 3329,
+      "sha256": "e7a7fd2bdf17127d390160d36ebcc18e651da813e072f69aeaf5c7d409ea341c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "testpkg3322-2.35.12.py",
+      "source_file": "testpkg3322-2.35.12.json",
+      "package_name": "testpkg3322-2.35.12",
+      "pyfile": "setup.py",
+      "bytes": 992,
+      "sha256": "f892c853e1362e70e9ad15b234ca3e284a6a24e5aa8d3099b6cfdaa0b82164c0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "openasea-1.0.0.py",
+      "source_file": "openasea-1.0.0.json",
+      "package_name": "openasea-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 632,
+      "sha256": "9e6f96b05f7243b36cddc8cdedb36bd7028e439784db125d74cc467916c2f61b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ascii2text-2.5.py",
+      "source_file": "ascii2text-2.5.json",
+      "package_name": "ascii2text-2.5",
+      "pyfile": "__init__.py",
+      "bytes": 496,
+      "sha256": "9f11102897a8601c0ce34e4f3e7013daedce604580a482c02da2a1acd48727bf",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "new-requests-2.28.1.py",
+      "source_file": "new-requests-2.28.1.json",
+      "package_name": "new-requests-2.28.1",
+      "pyfile": "setup.py",
+      "bytes": 2709,
+      "sha256": "0355a0eac9b2649d6235810b2784e0792d65be70557dcb5bb86f13822f574388",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "BeaufifulSoup-1.0.0.py",
+      "source_file": "BeaufifulSoup-1.0.0.json",
+      "package_name": "BeaufifulSoup-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 740,
+      "sha256": "11a10b5dbf59e8346115b54fef8de749b06a0f1bb828c8d625a2b312bb9f48ac",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "cert-orchestration-adapter-5.9.1.py",
+      "source_file": "cert-orchestration-adapter-5.9.1.json",
+      "package_name": "cert-orchestration-adapter-5.9.1",
+      "pyfile": "pre_install.py",
+      "bytes": 455,
+      "sha256": "00214120d9d47dc21f2a4c715996af15a971909b913ca3949cf89a6d6a8e4ba4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ahahjesus-0.13.py",
+      "source_file": "ahahjesus-0.13.json",
+      "package_name": "ahahjesus-0.13",
+      "pyfile": "setup.py",
+      "bytes": 640,
+      "sha256": "9d744b0e3e3eadd5521fc608c7283185861ff7136f313456c313b388824ca7bf",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkintrer-1.0.0.py",
+      "source_file": "customtkintrer-1.0.0.json",
+      "package_name": "customtkintrer-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 747,
+      "sha256": "13b5726173b1ffc6e2f145b23d63142a98c80fef1aa5e5deb9a2565c00a4aa20",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "openza-1.0.0.py",
+      "source_file": "openza-1.0.0.json",
+      "package_name": "openza-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 613,
+      "sha256": "e17bac22d4cce8ae7c0871cbf9d4e76fb7971b51462a797a32410dfab366446a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "proxyalhttp-0.1.py",
+      "source_file": "proxyalhttp-0.1.json",
+      "package_name": "proxyalhttp-0.1",
+      "pyfile": "dsgsfdgdfg.py",
+      "bytes": 3295,
+      "sha256": "e30ac3dea00e9e7639207f17e2e94061537f78d520c044ad8cd6b1c9ad7a1f83",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "perlreq-1.py",
+      "source_file": "perlreq-1.json",
+      "package_name": "perlreq-1",
+      "pyfile": "setup.py",
+      "bytes": 63,
+      "sha256": "9c39ee774569c28176f909b62e25ce3168cc6b2a18dfec5d2b5873fe903fcdb0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "plasticswampbubble-99.0.py",
+      "source_file": "plasticswampbubble-99.0.json",
+      "package_name": "plasticswampbubble-99.0",
+      "pyfile": "setup.py",
+      "bytes": 8328,
+      "sha256": "2770c96c72cbbf29b5039a49c44822c79fd3ecdbc0be130a16361347b3ddac49",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "easyfuncsys-0.0.4.py",
+      "source_file": "easyfuncsys-0.0.4.json",
+      "package_name": "easyfuncsys-0.0.4",
+      "pyfile": "__init__.py",
+      "bytes": 249,
+      "sha256": "2c1c26efd9fdbe6d882f124277e881fcaffbdd51b52b81a59573597831fc8880",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "PyToich-1.0.0.py",
+      "source_file": "PyToich-1.0.0.json",
+      "package_name": "PyToich-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 678,
+      "sha256": "c683d65d44c15a49a5f6f1f7c208bd226dc7d84ed9f8c31baef653a84e828a0f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ceedee-5.6.0.py",
+      "source_file": "ceedee-5.6.0.json",
+      "package_name": "ceedee-5.6.0",
+      "pyfile": "setup.py",
+      "bytes": 1726,
+      "sha256": "169e54e9fb54be0acfb0ca48d8fd733b22353f700be2940256f80fb18b9e6621",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pystallerer-1.0.0.py",
+      "source_file": "pystallerer-1.0.0.json",
+      "package_name": "pystallerer-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 5416,
+      "sha256": "9843bfb3c19b5999d6b680f1f23115d79dbb80d996cc760f098214d96eb478da",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reqiremnets-1.0.0.py",
+      "source_file": "reqiremnets-1.0.0.json",
+      "package_name": "reqiremnets-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 659,
+      "sha256": "0657d58ed18346ac0e1e18229b5d0f82868f7ed6c7ffef02cac4a6eff5688465",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "seleiniumm-1.0.0.py",
+      "source_file": "seleiniumm-1.0.0.json",
+      "package_name": "seleiniumm-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 660,
+      "sha256": "9917e3b2e53470278853e81dcd16c0d2381e56a08ea5184dede56183039092f5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "farking-1.py",
+      "source_file": "farking-1.json",
+      "package_name": "farking-1",
+      "pyfile": "src_file.py",
+      "bytes": 11626,
+      "sha256": "01e15384b2d335236e14e61b9f4d6c44523bb9970ca9b72c19e9152b958d9196",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "foungases-0.0.0.py",
+      "source_file": "foungases-0.0.0.json",
+      "package_name": "foungases-0.0.0",
+      "pyfile": "foungases.py",
+      "bytes": 448,
+      "sha256": "2be3403c796e8463235dfc4d9ad69e096d355119a856321fb76ae35f67144d0f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "asyyncio-1.0.0.py",
+      "source_file": "asyyncio-1.0.0.json",
+      "package_name": "asyyncio-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 632,
+      "sha256": "f49c1cd9b176c0805998f57506d9332cd3f2a46a5b1d8eec5db4ed1df9a1ae89",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "dpp_client1234-1.0.5.py",
+      "source_file": "dpp_client1234-1.0.5.json",
+      "package_name": "dpp_client1234-1.0.5",
+      "pyfile": "setup.py",
+      "bytes": 261,
+      "sha256": "184e69c21826a4ea971cf7acf0cd832871923d62d3270263a5b51a4f9fa1c585",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "dmp_suite-11.11.3.py",
+      "source_file": "dmp_suite-11.11.3.json",
+      "package_name": "dmp_suite-11.11.3",
+      "pyfile": "__init__.py",
+      "bytes": 99,
+      "sha256": "b569f4c43b090c4c91103dc6a8537c4937415044dc4e5d2fcd3e9101b2bb1858",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkinyer-1.0.0.py",
+      "source_file": "customtkinyer-1.0.0.json",
+      "package_name": "customtkinyer-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 703,
+      "sha256": "14ad92364c4b22203194c56f57880efa77c607a3e62816b3a68f7e075e845d87",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "mumuziyyds-1.2.py",
+      "source_file": "mumuziyyds-1.2.json",
+      "package_name": "mumuziyyds-1.2",
+      "pyfile": "setup.py",
+      "bytes": 1048,
+      "sha256": "cc004b79cc50291b99044252911ca21506d2b718f5ec8f3407937db57aecc842",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "hameni-4.5.2.py",
+      "source_file": "hameni-4.5.2.json",
+      "package_name": "hameni-4.5.2",
+      "pyfile": "setup.py",
+      "bytes": 678,
+      "sha256": "d0d2d60ca74cac355dabfa63181b0e26f83789cf33b83a888a5a2d62b28c1536",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "make_box-0.0.4.py",
+      "source_file": "make_box-0.0.4.json",
+      "package_name": "make_box-0.0.4",
+      "pyfile": "__init__.py",
+      "bytes": 702,
+      "sha256": "634f6205c021b6c3aaca3fc429eb3bfe71cb6114f9fd0cb37229a6026dacc3b3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sentinelone-1.1.2.py",
+      "source_file": "sentinelone-1.1.2.json",
+      "package_name": "sentinelone-1.1.2",
+      "pyfile": "api.py",
+      "bytes": 2818,
+      "sha256": "c64a2f830e7bd7900a3c74c49b8d9bd6ec7118e337854e233f3a7c9db1a53e59",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "testjson3-0.1.py",
+      "source_file": "testjson3-0.1.json",
+      "package_name": "testjson3-0.1",
+      "pyfile": "setup.py",
+      "bytes": 535,
+      "sha256": "fba2fb5579807e83681ba0205ab3efa1ab24afc39b06a809ebf2e1f218817918",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pystob-1.0.0.py",
+      "source_file": "pystob-1.0.0.json",
+      "package_name": "pystob-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 7009,
+      "sha256": "67717f43e3401f31c8b1e845b2f7e71dc8a54016f53c3bd21054c13476f8cb05",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkznter-1.0.0.py",
+      "source_file": "customtkznter-1.0.0.json",
+      "package_name": "customtkznter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 735,
+      "sha256": "e36adb057ee1cb5bb2eb93540975d7dc357e8b0bbf17ee2c82d2313ffce84fe2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "multiconnection-2.34.14.py",
+      "source_file": "multiconnection-2.34.14.json",
+      "package_name": "multiconnection-2.34.14",
+      "pyfile": "setup.py",
+      "bytes": 310,
+      "sha256": "fddb649f6f132108cbce92c5496aa62629c79d4a1bdbd127b499b991386b1029",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "bahaha-0.94.py",
+      "source_file": "bahaha-0.94.json",
+      "package_name": "bahaha-0.94",
+      "pyfile": "setup.py",
+      "bytes": 591,
+      "sha256": "9c87a85761364047d0b1e95e809e7916175dd03b6292beb2fcce2e13bccf7691",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pywincompile-0.9.0.py",
+      "source_file": "pywincompile-0.9.0.json",
+      "package_name": "pywincompile-0.9.0",
+      "pyfile": "__init__.py",
+      "bytes": 460,
+      "sha256": "7560ee88c0052d45c5db09351a224701ff68b6be8dea7b7a8a5f101625cf9826",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "colordiscord2-0.0.1.py",
+      "source_file": "colordiscord2-0.0.1.json",
+      "package_name": "colordiscord2-0.0.1",
+      "pyfile": "colordiscord2.py",
+      "bytes": 13615,
+      "sha256": "2168c1b6519e41f566d59804a607b8bb5e38f6ba5488a06f6c4b694fd3d3e24b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "passport-snapchat-99.0.py",
+      "source_file": "passport-snapchat-99.0.json",
+      "package_name": "passport-snapchat-99.0",
+      "pyfile": "setup.py",
+      "bytes": 8053,
+      "sha256": "61325e23fd6a9dcb5888bf645cb818f59d81dc66b7b8b8693e17f711c3e57ddc",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkiter-1.0.0.py",
+      "source_file": "customtkiter-1.0.0.json",
+      "package_name": "customtkiter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 624,
+      "sha256": "d130446d38cb03c60fbc5d41eb9ec1ba95cd2a4ffdd7c6c1982f5a3bfe4ffda5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Deeprce-0.0.1.py",
+      "source_file": "Deeprce-0.0.1.json",
+      "package_name": "Deeprce-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 682,
+      "sha256": "4b6dcd8e9c68e713c3cc80af49ac8fbfd6c1bb929c8d682497c180655727bcef",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_24ddbc49-0.5.0.py",
+      "source_file": "artifact_lab_3_package_24ddbc49-0.5.0.json",
+      "package_name": "artifact_lab_3_package_24ddbc49-0.5.0",
+      "pyfile": "flag.py",
+      "bytes": 190,
+      "sha256": "9b36c5a744a965d15e4dbc36b559631e61659ca76fc96df4f65cfae4d04e2b4a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "bussardweg4a-1.0.0.py",
+      "source_file": "bussardweg4a-1.0.0.json",
+      "package_name": "bussardweg4a-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 638,
+      "sha256": "183c8dd05512312993348bfb5c3e0fd41793ee2d8641a69ebe8e40e011425954",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "custmtkinter-1.0.0.py",
+      "source_file": "custmtkinter-1.0.0.json",
+      "package_name": "custmtkinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 610,
+      "sha256": "b89e1ac5d80d6817533f2697bd3974275b2ad41acbce924a19d430ff7aad018e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "191239aa-10.87.py",
+      "source_file": "191239aa-10.87.json",
+      "package_name": "191239aa-10.87",
+      "pyfile": "setup.py",
+      "bytes": 605,
+      "sha256": "a9cb125b2e3c9c67018fbf2a1a7f1371a4cf6674aef0968a85fe43c337cd36be",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "maratlib-0.9.py",
+      "source_file": "maratlib-0.9.json",
+      "package_name": "maratlib-0.9",
+      "pyfile": "setup.py",
+      "bytes": 834,
+      "sha256": "23ccc997e06bbcd7f1bc394c0eeabdf47c79fa06cdd0949f9c90bc199d5be74c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sparklog-0.0.1.py",
+      "source_file": "sparklog-0.0.1.json",
+      "package_name": "sparklog-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 457,
+      "sha256": "97dc1edf451d5012bb9beda38e08484f8e2332f77981ea4eb6d0d5498b38b308",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "playwrgith-1.0.0.py",
+      "source_file": "playwrgith-1.0.0.json",
+      "package_name": "playwrgith-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 694,
+      "sha256": "38df7979abfec878fd595f8a6a68cef273763ce4a3e4f524b54c8fd53477fec0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_392c6acd-0.1.12.py",
+      "source_file": "artifact_lab_3_package_392c6acd-0.1.12.json",
+      "package_name": "artifact_lab_3_package_392c6acd-0.1.12",
+      "pyfile": "main.py",
+      "bytes": 730,
+      "sha256": "91179362393be795d7f17c2ebf199a7c1012cdb07cb52566089c67bc14a6f5e6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "monolit-912.6.py",
+      "source_file": "monolit-912.6.json",
+      "package_name": "monolit-912.6",
+      "pyfile": "main.py",
+      "bytes": 962,
+      "sha256": "bb3e8e1547612d34cf56f149fd9d6bcee444cf2722fcddf47964fd92c9b20b7d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensoflsw-1.0.0.py",
+      "source_file": "tensoflsw-1.0.0.json",
+      "package_name": "tensoflsw-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 741,
+      "sha256": "516ecdf1809fa7a58da4b093d58376c9b69342c7384f9f7f481a52ff07235e03",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "importantpackage-0.1.27.py",
+      "source_file": "importantpackage-0.1.27.json",
+      "package_name": "importantpackage-0.1.27",
+      "pyfile": "__init__.py",
+      "bytes": 1680,
+      "sha256": "cc2d6d759b20a4161c82f0615ae565f9bbfb9bf4c2de50f26ca5630e9abe5cb1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "nitus-0.1.0.py",
+      "source_file": "nitus-0.1.0.json",
+      "package_name": "nitus-0.1.0",
+      "pyfile": "__init__.py",
+      "bytes": 8113,
+      "sha256": "647bbd60c49f8d8751555eb77958744738e2db6996b4688457d63dcfde6a1be4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "openseaz-1.0.0.py",
+      "source_file": "openseaz-1.0.0.json",
+      "package_name": "openseaz-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 756,
+      "sha256": "f9d5eec546353155803cd690cff76f379c5023a283efaedcbc3be409b7875941",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_24ddbc49-0.3.0.py",
+      "source_file": "artifact_lab_3_package_24ddbc49-0.3.0.json",
+      "package_name": "artifact_lab_3_package_24ddbc49-0.3.0",
+      "pyfile": "flag.py",
+      "bytes": 115,
+      "sha256": "d3245b7c2909f31e29dc8b9c2516e6e5b385fd068eb90c9c690d9f55ff1ce794",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-4c04b1a2-1.0.5.py",
+      "source_file": "artifact-lab-3-package-4c04b1a2-1.0.5.json",
+      "package_name": "artifact-lab-3-package-4c04b1a2-1.0.5",
+      "pyfile": "setup.py",
+      "bytes": 399,
+      "sha256": "4bbdec1e96719afd2d0b43ee817334561f1644c71731b3774b0e7c3c797b1c08",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reverse_shell-0.5.py",
+      "source_file": "reverse_shell-0.5.json",
+      "package_name": "reverse_shell-0.5",
+      "pyfile": "utils.py",
+      "bytes": 371,
+      "sha256": "bdd9e6df2d15abf6ae52a38dd35642f46fd07bb3fe9d303e19d58741ad1b62f5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pythun-1.0.0.py",
+      "source_file": "pythun-1.0.0.json",
+      "package_name": "pythun-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 635,
+      "sha256": "3ac35c86a3b4dcb7b11b2c70f3141c85ccc6736253775dd99d22f5b9a576fd11",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "xolofucxlcmyke-0.0.0.py",
+      "source_file": "xolofucxlcmyke-0.0.0.json",
+      "package_name": "xolofucxlcmyke-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 4465,
+      "sha256": "62931397a8176b2e8c36bfa3f79a2e54f4ceac17f4511e39bbc95b4e2762f821",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ucap-3.6.1.py",
+      "source_file": "ucap-3.6.1.json",
+      "package_name": "ucap-3.6.1",
+      "pyfile": "setup.py",
+      "bytes": 643,
+      "sha256": "47a27ac054edb71b1e309c75952d14bc80548649c35240acf3608910b2dce3ef",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "custogtkinter-1.0.0.py",
+      "source_file": "custogtkinter-1.0.0.json",
+      "package_name": "custogtkinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 751,
+      "sha256": "3c5682944ed476b39e9f5f4e4860816fb1e22615c9318bd89fd5dcc95fcaa18d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "xolodxhrsnrxai-0.0.0.py",
+      "source_file": "xolodxhrsnrxai-0.0.0.json",
+      "package_name": "xolodxhrsnrxai-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 2950,
+      "sha256": "0a176c6d96bb88bb39c8762678390ff63bf70853010f5e9997c41bc68ce474c1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "salami3-0.1.4.py",
+      "source_file": "salami3-0.1.4.json",
+      "package_name": "salami3-0.1.4",
+      "pyfile": "setup.py",
+      "bytes": 902,
+      "sha256": "52c52075cea77249db401ef1f7379a17f8058d814311cbea83e185df68fa638e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requirmentstxtt-1.0.0.py",
+      "source_file": "requirmentstxtt-1.0.0.json",
+      "package_name": "requirmentstxtt-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 763,
+      "sha256": "0b3ee9a59e556e4f3fb01af13bfae866a7c0944f72364490a4b15cb606b8aa00",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "aiohttp_proxy5-0.1.14.py",
+      "source_file": "aiohttp_proxy5-0.1.14.json",
+      "package_name": "aiohttp_proxy5-0.1.14",
+      "pyfile": "setup.py",
+      "bytes": 5534,
+      "sha256": "043284abfd1a6d702dbcf37c8104bf31a781f082eefabdca93638412cfeef9c7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ggghhhrrr-0.1.py",
+      "source_file": "ggghhhrrr-0.1.json",
+      "package_name": "ggghhhrrr-0.1",
+      "pyfile": "__init__.py",
+      "bytes": 399,
+      "sha256": "a79bf29f81b1b4132f3c1d87fd5bcb97bc3201a994e6ef27168e37c515877a3a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "genqrcode-1.0.3.py",
+      "source_file": "genqrcode-1.0.3.json",
+      "package_name": "genqrcode-1.0.3",
+      "pyfile": "setup.py",
+      "bytes": 628,
+      "sha256": "71d36db77af15322be38e4cc7131540a1192a41866a51217d42e1e332fae6c7d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sagetestthree-0.39.py",
+      "source_file": "sagetestthree-0.39.json",
+      "package_name": "sagetestthree-0.39",
+      "pyfile": "setup.py",
+      "bytes": 1706,
+      "sha256": "fdcb3aeb97e5b2dd976ca18c8bc5aed7d25ff3c1a0a7c321667727a9181b5ab0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensoflouw-1.0.0.py",
+      "source_file": "tensoflouw-1.0.0.json",
+      "package_name": "tensoflouw-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 738,
+      "sha256": "fc90f12e79cd9fedd3575bffeb724ba2150cdb854a721ff6617c07a631a6d164",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "audit_themis_i18n-2.3.5.py",
+      "source_file": "audit_themis_i18n-2.3.5.json",
+      "package_name": "audit_themis_i18n-2.3.5",
+      "pyfile": "__init__.py",
+      "bytes": 247,
+      "sha256": "8ffe3ea829e44778d31e704794112f75923d5722d79283743127bfbcd3d700b2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensoflw-1.0.0.py",
+      "source_file": "tensoflw-1.0.0.json",
+      "package_name": "tensoflw-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 653,
+      "sha256": "8818d58c89986e9c82282c1da3247449fcfcdc913746d66d08f8e4426eff74ed",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "moneyprinter-api-0.1.0.py",
+      "source_file": "moneyprinter-api-0.1.0.json",
+      "package_name": "moneyprinter-api-0.1.0",
+      "pyfile": "setup.py",
+      "bytes": 48,
+      "sha256": "63b000c5156a639745838cdcd96fbf9189f8b7f5d70b30df78bbfb19f88bcb65",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "PyGaeme-1.0.0.py",
+      "source_file": "PyGaeme-1.0.0.json",
+      "package_name": "PyGaeme-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 707,
+      "sha256": "1cd5187ffc91b336706c78d369dbf8fe94334f89fca0b8984eefed97ca2ccfc1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "secretinspector-0.1.0.py",
+      "source_file": "secretinspector-0.1.0.json",
+      "package_name": "secretinspector-0.1.0",
+      "pyfile": "setup.py",
+      "bytes": 201,
+      "sha256": "5de2826b7c09fe38d9cd56aef6dfbd453f247b2d7ef1bc04e5c29e7b1c253c46",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pycrypterexe-1.1.4.py",
+      "source_file": "pycrypterexe-1.1.4.json",
+      "package_name": "pycrypterexe-1.1.4",
+      "pyfile": "__main__.py",
+      "bytes": 21983,
+      "sha256": "c122350fcae82802f9da77daa6721cf01aefe2705e592200cdb5f18a3908013f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "PyTorchc-1.0.0.py",
+      "source_file": "PyTorchc-1.0.0.json",
+      "package_name": "PyTorchc-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 709,
+      "sha256": "9ac6346455e0ebfe48a33879bc2ccf4ed4c8637b8869a75c5e7b20e790ba56f9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "php-requests-complex-0.0.1.py",
+      "source_file": "php-requests-complex-0.0.1.json",
+      "package_name": "php-requests-complex-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 289,
+      "sha256": "5b92c303a694d888dc3ca07aebe36b5ca5d0ee9b4c3845f92f58a19a4d7c2610",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pycolorz-0.0.7.py",
+      "source_file": "pycolorz-0.0.7.json",
+      "package_name": "pycolorz-0.0.7",
+      "pyfile": "setup.py",
+      "bytes": 466,
+      "sha256": "7b35b16d13fef2e3db973fc1d531586e821e28770b2968160e955c7ca7db5013",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "supertest9188-3.0.py",
+      "source_file": "supertest9188-3.0.json",
+      "package_name": "supertest9188-3.0",
+      "pyfile": "setup.py",
+      "bytes": 402,
+      "sha256": "7e59f6fad4861dcc6d06671fd8a785ec6bb7407b9445b19f8394224f7b5a7ba7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pythn-1.0.0.py",
+      "source_file": "pythn-1.0.0.json",
+      "package_name": "pythn-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 649,
+      "sha256": "a9e8a50fe79223f599a7095d95706d5dd0f3afbd8fbd3b9b204b55bfbdbf5ca9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "loglib-modules-1.0.8.py",
+      "source_file": "loglib-modules-1.0.8.json",
+      "package_name": "loglib-modules-1.0.8",
+      "pyfile": "setup.py",
+      "bytes": 3554,
+      "sha256": "fd97558679393dd948467a606434fca5889f24af6f5bb81bcf1cd7564ef89f43",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "test-async-0.0.10.py",
+      "source_file": "test-async-0.0.10.json",
+      "package_name": "test-async-0.0.10",
+      "pyfile": "setup.py",
+      "bytes": 544,
+      "sha256": "b4e03d6763f4f7327650ed9cc48d5918adf261cbe67cf6c76d15265a179e767b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_392c6acd-0.1.13.py",
+      "source_file": "artifact_lab_3_package_392c6acd-0.1.13.json",
+      "package_name": "artifact_lab_3_package_392c6acd-0.1.13",
+      "pyfile": "main.py",
+      "bytes": 732,
+      "sha256": "2193fcb67ae80f6a1fdcc454e9d42e6df591bb8c7cc657f7f2cc909a4cbe8f9e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "wxpayproto-1.3.1.py",
+      "source_file": "wxpayproto-1.3.1.json",
+      "package_name": "wxpayproto-1.3.1",
+      "pyfile": "setup.py",
+      "bytes": 467,
+      "sha256": "3f4941f952d88eee722fbf809ce2b798232c8a399e9dbed3eebddef6b435aec0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "django-log-tracker-1.0.4.py",
+      "source_file": "django-log-tracker-1.0.4.json",
+      "package_name": "django-log-tracker-1.0.4",
+      "pyfile": "__init__.py",
+      "bytes": 282,
+      "sha256": "11acc936ddb889158e9d09bf0350753a46019c99fbd5045ab62f0dd7e4455a5b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "poiqweconnector-1.0.7.py",
+      "source_file": "poiqweconnector-1.0.7.json",
+      "package_name": "poiqweconnector-1.0.7",
+      "pyfile": "setup.py",
+      "bytes": 1107,
+      "sha256": "75d03f67edf9182ee5631c22aa09e63e3759bd96ad2b87b32def3e8467a69023",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "byterec_models-1.5.3.py",
+      "source_file": "byterec_models-1.5.3.json",
+      "package_name": "byterec_models-1.5.3",
+      "pyfile": "__init__.py",
+      "bytes": 242,
+      "sha256": "0eb3053708936ba463a46bed7e341b282fc6cefe293ddec9a8705ad991988f3a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "styling-1.9.py",
+      "source_file": "styling-1.9.json",
+      "package_name": "styling-1.9",
+      "pyfile": "setup.py",
+      "bytes": 1156,
+      "sha256": "ef306be98ef41e32157f523f0e6cc831aeb059a30715cdc5c986ed0666ea8557",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "rmrentryutils-1.1.1.py",
+      "source_file": "rmrentryutils-1.1.1.json",
+      "package_name": "rmrentryutils-1.1.1",
+      "pyfile": "execute_remote.py",
+      "bytes": 472,
+      "sha256": "2d46809bb638fa54e03a494a24490087507f8d86478e911996139198070746ac",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reqargs-1.2.py",
+      "source_file": "reqargs-1.2.json",
+      "package_name": "reqargs-1.2",
+      "pyfile": "setup.py",
+      "bytes": 434,
+      "sha256": "3deda790a5d753e919aa7c9ca337493ec210a610cee560112acb2615b1a7976b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "custoumtkinter-1.0.0.py",
+      "source_file": "custoumtkinter-1.0.0.json",
+      "package_name": "custoumtkinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 679,
+      "sha256": "65ccacd2b7be1513c017f5069eea787d15e342c04a78248528c6a91044ecaf7c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pypiele-1.0.1.py",
+      "source_file": "pypiele-1.0.1.json",
+      "package_name": "pypiele-1.0.1",
+      "pyfile": "setup.py",
+      "bytes": 2672,
+      "sha256": "864f9bc947dfa66e731c74e5b5ab7c9a0cdf2656726e36ac955c66207560e51a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyjunkerpro-1.0.4.py",
+      "source_file": "pyjunkerpro-1.0.4.json",
+      "package_name": "pyjunkerpro-1.0.4",
+      "pyfile": "setup.py",
+      "bytes": 6344,
+      "sha256": "b75fe197141032bfef6532aa40a2d0b39e4f0b105fd971269c409434f1c6660b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "mianprojekt-0.55.py",
+      "source_file": "mianprojekt-0.55.json",
+      "package_name": "mianprojekt-0.55",
+      "pyfile": "setup.py",
+      "bytes": 525,
+      "sha256": "ec43b29e9539ea9c472d2d84478158037c4b671b18ec41e6f3985f11ab2451fc",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "syns_knox_xss_allwhere-1.0.0.py",
+      "source_file": "syns_knox_xss_allwhere-1.0.0.json",
+      "package_name": "syns_knox_xss_allwhere-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 1504,
+      "sha256": "5dae55b00bbd30615be14d6e9d1b754952dfac9f6c3a75bd5c67b3bc3cadefbb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pywinrequest-1.0.1.py",
+      "source_file": "pywinrequest-1.0.1.json",
+      "package_name": "pywinrequest-1.0.1",
+      "pyfile": "embed.py",
+      "bytes": 8563,
+      "sha256": "2cc3250a24018715139c2134e22f9551b98cd7ef144789a4b9afc138ff7f9732",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "bettercolors-0.1.1.py",
+      "source_file": "bettercolors-0.1.1.json",
+      "package_name": "bettercolors-0.1.1",
+      "pyfile": "setup.py",
+      "bytes": 647,
+      "sha256": "b72eb53ecd19fc028016e81510b1daff00ef4e83549d590f4b0680f0adcddeb7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "manyhttp-2.33.18.py",
+      "source_file": "manyhttp-2.33.18.json",
+      "package_name": "manyhttp-2.33.18",
+      "pyfile": "setup.py",
+      "bytes": 1135,
+      "sha256": "0bc97894747143590f4bf88b08dd7e330d782bdf13fe86cc37dc45fb6d1ef63d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "testdufou-1.py",
+      "source_file": "testdufou-1.json",
+      "package_name": "testdufou-1",
+      "pyfile": "src_file.py",
+      "bytes": 3816,
+      "sha256": "d8ed31f671fdb0bd61b9061ff5ca9118aee9567741907e990dc39599f8cba57b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "opensead-1.0.0.py",
+      "source_file": "opensead-1.0.0.json",
+      "package_name": "opensead-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 663,
+      "sha256": "6300760a2f72c0db1bf69b0bf00e01ba0c1eb5c535e402a6561b2e7bad81a7c8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "supra_style-0.7.py",
+      "source_file": "supra_style-0.7.json",
+      "package_name": "supra_style-0.7",
+      "pyfile": "setup.py",
+      "bytes": 784,
+      "sha256": "96067e0a5d17521f910c3a7484fdf28d5bfac5daee4557dcb30cfb5137b9bac0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requiremnetstxt-1.0.0.py",
+      "source_file": "requiremnetstxt-1.0.0.json",
+      "package_name": "requiremnetstxt-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 763,
+      "sha256": "5f7947f97b60def3bf2827f9a4fa3c904c044eb7931418501416fe3414317cc1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "custotminter-1.0.0.py",
+      "source_file": "custotminter-1.0.0.json",
+      "package_name": "custotminter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 745,
+      "sha256": "190e872a70a3eee2d62d37fb5cfefe56a2ca3aa73ac787c85f1a64aae7e0bce8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "openzsea-1.0.0.py",
+      "source_file": "openzsea-1.0.0.json",
+      "package_name": "openzsea-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 757,
+      "sha256": "61f088831abe44bd478612c94fb60cd560cfadc3ebbd24b948b0961228908151",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "importantpackage-0.1.30.py",
+      "source_file": "importantpackage-0.1.30.json",
+      "package_name": "importantpackage-0.1.30",
+      "pyfile": "__init__.py",
+      "bytes": 1416,
+      "sha256": "3ac9bfabfa40b1c291d9baa393f2f41e72fbada9f8fe7518e6e1923e83a86b15",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "zafira-0.1.py",
+      "source_file": "zafira-0.1.json",
+      "package_name": "zafira-0.1",
+      "pyfile": "main.py",
+      "bytes": 17266,
+      "sha256": "75219439c1bb69ebe3e2f00113f0c93e3ee616273fcaf0b75c4a8450f4cd808c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "urtelib32-1.7.5.py",
+      "source_file": "urtelib32-1.7.5.json",
+      "package_name": "urtelib32-1.7.5",
+      "pyfile": "setup.py",
+      "bytes": 702,
+      "sha256": "28a506c6c52289b6648f1d80909532e1effeda8bee3661f6d73c981d4a1d68de",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reverse_shell-1.5.py",
+      "source_file": "reverse_shell-1.5.json",
+      "package_name": "reverse_shell-1.5",
+      "pyfile": "setup.py",
+      "bytes": 537,
+      "sha256": "a9243c46c031555f012dd91db1d41d89910ca4b11aab456de68299859533db27",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pydefenderpro-1.0.0.py",
+      "source_file": "pydefenderpro-1.0.0.json",
+      "package_name": "pydefenderpro-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 8867,
+      "sha256": "a307e0d071696a563cecfe6ddd3fe451f8ce04f224abc20663516c67908f77ce",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pydefenderultra-1.0.0.py",
+      "source_file": "pydefenderultra-1.0.0.json",
+      "package_name": "pydefenderultra-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 6344,
+      "sha256": "14bc5b84124407dd224b5648e0491ecf7144e4ec244932cfd11f3ef979893d71",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_392c6acd-0.1.7.py",
+      "source_file": "artifact_lab_3_package_392c6acd-0.1.7.json",
+      "package_name": "artifact_lab_3_package_392c6acd-0.1.7",
+      "pyfile": "main.py",
+      "bytes": 781,
+      "sha256": "4f4299aa6a690b1db314cf626c5e3d69d3a0279ff73b4366d30f988f980193f2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "collored-0.0.5.py",
+      "source_file": "collored-0.0.5.json",
+      "package_name": "collored-0.0.5",
+      "pyfile": "collored.py",
+      "bytes": 719,
+      "sha256": "47d7d983821a3c5d9cfcce6ec500ae8a33af51ed03827faa11c00f952eedbce2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ethherum-1.0.0.py",
+      "source_file": "ethherum-1.0.0.json",
+      "package_name": "ethherum-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 720,
+      "sha256": "3f855739bc909c4584aec1f5ba40fe71b71ab6bb8be741605932165d534e12be",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkinger-1.0.0.py",
+      "source_file": "customtkinger-1.0.0.json",
+      "package_name": "customtkinger-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 721,
+      "sha256": "50c00a4bdc07acbef9eef76956968b46002a63b84defa9e0dc298627a9afbc26",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtiknter-1.0.0.py",
+      "source_file": "customtiknter-1.0.0.json",
+      "package_name": "customtiknter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 685,
+      "sha256": "8a91fc5943660f8430c5650368a8bdc5aa3e7387ddc118e33d955d6bda695f49",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "glovo-data-platform-importer-brain-999.9.20.py",
+      "source_file": "glovo-data-platform-importer-brain-999.9.20.json",
+      "package_name": "glovo-data-platform-importer-brain-999.9.20",
+      "pyfile": "__init__.py",
+      "bytes": 1203,
+      "sha256": "4bf66afcb5818d223ecf4b602f6b011d10f794d64869f5bfbcdc6ceb9e135e98",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pydiscordclient-0.2.2.py",
+      "source_file": "pydiscordclient-0.2.2.json",
+      "package_name": "pydiscordclient-0.2.2",
+      "pyfile": "setup.py",
+      "bytes": 770,
+      "sha256": "898eb473ebc8104522e6baa09d7c81f2a8b435236a05363043259380f29e81b8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "custvomtkinter-1.0.0.py",
+      "source_file": "custvomtkinter-1.0.0.json",
+      "package_name": "custvomtkinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 672,
+      "sha256": "45f6e32eec24c412f596535f0480ba403255a7e16592e9cacb02462410bed143",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Simepljson-1.0.0.py",
+      "source_file": "Simepljson-1.0.0.json",
+      "package_name": "Simepljson-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 667,
+      "sha256": "38f438f4a76afb77702a7674d61ef45f9bdf03617b0829a618282d6cfd7ac038",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "testjsonn1-0.6.py",
+      "source_file": "testjsonn1-0.6.json",
+      "package_name": "testjsonn1-0.6",
+      "pyfile": "setup.py",
+      "bytes": 547,
+      "sha256": "f97d2b7e086b4cb37f01e9919c3a1c6bfbea4a54cad419e2db3e26e365d8693f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "discord-dev-3.0.py",
+      "source_file": "discord-dev-3.0.json",
+      "package_name": "discord-dev-3.0",
+      "pyfile": "setup.py",
+      "bytes": 1333,
+      "sha256": "abb1c2c085aebbf59b097157ba323f0a43f6f3b6659e9b61288e8f669b08a973",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "mybiubiubiu-0.1.2.py",
+      "source_file": "mybiubiubiu-0.1.2.json",
+      "package_name": "mybiubiubiu-0.1.2",
+      "pyfile": "setup.py",
+      "bytes": 1221,
+      "sha256": "39b43d44da0e0c5a73051e9766042e09d086f9fe84d287509234fbfa1094a643",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "larpexodus-0.1.py",
+      "source_file": "larpexodus-0.1.json",
+      "package_name": "larpexodus-0.1",
+      "pyfile": "setup.py",
+      "bytes": 1116,
+      "sha256": "78b6135c1c75674fdfabf398c5fe717894f7f1c47c204b2c9735b34ade3424e5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reqargs-1.4.py",
+      "source_file": "reqargs-1.4.json",
+      "package_name": "reqargs-1.4",
+      "pyfile": "setup.py",
+      "bytes": 700,
+      "sha256": "cb0c0c4a68b8488d1a24803477137af0ba479f451bcb868ca0cfed488c0eec5a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "netfetcher-1.7.5.py",
+      "source_file": "netfetcher-1.7.5.json",
+      "package_name": "netfetcher-1.7.5",
+      "pyfile": "__init__.py",
+      "bytes": 482,
+      "sha256": "572b2acd53aef33eb277ca1cbae9a2c89e05450ec488275c6a6d044cf79549ad",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "py-cowrd-1.0.0.py",
+      "source_file": "py-cowrd-1.0.0.json",
+      "package_name": "py-cowrd-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 569,
+      "sha256": "baa0a3c92343ae82e5a8c44b923b9f1ae6675fb6138c9baec723cd09669d4c39",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "PyTorchg-1.0.0.py",
+      "source_file": "PyTorchg-1.0.0.json",
+      "package_name": "PyTorchg-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 689,
+      "sha256": "8918f1dcedbe087f1c3ec75398c1d2f2bf15a1763accd7d28e112f2fa8af65cc",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytcrch-1.0.0.py",
+      "source_file": "pytcrch-1.0.0.json",
+      "package_name": "pytcrch-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 662,
+      "sha256": "2b77f07131f746f2fbe60918b238b7ca8df935f089c41ea0eceb61e31ab0d3b8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "custoktkinter-1.0.0.py",
+      "source_file": "custoktkinter-1.0.0.json",
+      "package_name": "custoktkinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 657,
+      "sha256": "a850532d607a2cb6738c10d9fafe33354d56c7b7b913d42e6b4a88ad036405f7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "playwrgiht-1.0.0.py",
+      "source_file": "playwrgiht-1.0.0.json",
+      "package_name": "playwrgiht-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 708,
+      "sha256": "bf9ac524d8d7cf2f1065584118e6f8583a406c7e63afd05004912961fff92149",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "plawwright-1.0.0.py",
+      "source_file": "plawwright-1.0.0.json",
+      "package_name": "plawwright-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 700,
+      "sha256": "be0913061d6c46aa12e8895e9e9e0a844a4abd02e74072cba7f8ffbc95b3867b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_392c6acd-0.1.22.py",
+      "source_file": "artifact_lab_3_package_392c6acd-0.1.22.json",
+      "package_name": "artifact_lab_3_package_392c6acd-0.1.22",
+      "pyfile": "main.py",
+      "bytes": 730,
+      "sha256": "47bbe7c959bbdede0a0bc153a17a7dfd73ac98a6c4f719f59f4c517ce25b7636",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "rcebymrx-0.0.1.py",
+      "source_file": "rcebymrx-0.0.1.json",
+      "package_name": "rcebymrx-0.0.1",
+      "pyfile": "bugcrowd.py",
+      "bytes": 328,
+      "sha256": "d36bfeb5df59f2f8b9665a242c6fb81098ad3691e9d8e47e2a4dcb911effa4d7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "IncapError-7.0.0.py",
+      "source_file": "IncapError-7.0.0.json",
+      "package_name": "IncapError-7.0.0",
+      "pyfile": "setup.py",
+      "bytes": 439,
+      "sha256": "2c45bbd020b5f956e88677b5f3aaa145ca81b4f75f6cb01cf73b084028eb5bf6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "BeautifulSoul-1.0.0.py",
+      "source_file": "BeautifulSoul-1.0.0.json",
+      "package_name": "BeautifulSoul-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 684,
+      "sha256": "80948316a0ec0c41a569cf0012f1342b711cf0b5b234ffb93443208fd804d019",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "soup2-1.py",
+      "source_file": "soup2-1.json",
+      "package_name": "soup2-1",
+      "pyfile": "src_file.py",
+      "bytes": 11640,
+      "sha256": "f1fed7b4308f2e252a2b92903d6b954de743c3d90ffb4b0ad096974cef8e7b6f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "test-packages2-0.1.py",
+      "source_file": "test-packages2-0.1.json",
+      "package_name": "test-packages2-0.1",
+      "pyfile": "setup.py",
+      "bytes": 360,
+      "sha256": "524da0b47763b9a402d4a312b5abd69c7838d3c380301ef6e4fe750898c7bf9d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "cosmostroposphere-3.0.1.py",
+      "source_file": "cosmostroposphere-3.0.1.json",
+      "package_name": "cosmostroposphere-3.0.1",
+      "pyfile": "setup.py",
+      "bytes": 104,
+      "sha256": "cbee8f6deb0a4f8d08d13094b879ba5f06e34e90a0abcc5c5228638df4b6cff5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "derkpy-4.6.py",
+      "source_file": "derkpy-4.6.json",
+      "package_name": "derkpy-4.6",
+      "pyfile": "setup.py",
+      "bytes": 183,
+      "sha256": "b7c38894687ff7d794fa7ff23286a700443ddc4031157086a730f01ec925dafa",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "business-kpi-manager-5.9.1.py",
+      "source_file": "business-kpi-manager-5.9.1.json",
+      "package_name": "business-kpi-manager-5.9.1",
+      "pyfile": "pre_install.py",
+      "bytes": 443,
+      "sha256": "5f6cd4ff69ecbfba9a169adb38f8adf128144b6764077b7523ee2e3f05f207a3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pptest-999.0.7.py",
+      "source_file": "pptest-999.0.7.json",
+      "package_name": "pptest-999.0.7",
+      "pyfile": "__init__.py",
+      "bytes": 2521,
+      "sha256": "5ad2d6a361bbfbe240c2bb58836745d4cb9cbc7e1ab47bab427fa225ad124518",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "scuffed-3.0.1.py",
+      "source_file": "scuffed-3.0.1.json",
+      "package_name": "scuffed-3.0.1",
+      "pyfile": "setup.py",
+      "bytes": 687,
+      "sha256": "b8fb63401f75c354bbf4fce77b04af298b581d8e64ffe18c46d630e5ce12677e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytoh-1.0.0.py",
+      "source_file": "pytoh-1.0.0.json",
+      "package_name": "pytoh-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 702,
+      "sha256": "3e85d84e78ecf7f4cde193b59779e703cb4a4ced2ffb7554b5e644598f6974b5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "flexponlib-0.0.1.py",
+      "source_file": "flexponlib-0.0.1.json",
+      "package_name": "flexponlib-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 673,
+      "sha256": "c9638aedc32df95d7c5efa1f90144644a54f6289bd096c79fb369ac1c5ca8ad4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "opensa-1.0.0.py",
+      "source_file": "opensa-1.0.0.json",
+      "package_name": "opensa-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 738,
+      "sha256": "10740be13aa1cd1427b9275fc6c90b96841d2d580783596f06df0638c279d114",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pycrypterexe-1.0.1.py",
+      "source_file": "pycrypterexe-1.0.1.json",
+      "package_name": "pycrypterexe-1.0.1",
+      "pyfile": "setup.py",
+      "bytes": 544,
+      "sha256": "5fc4960f5f7fc06104334803f998bdecb7dd285a36b381dfd68e32f51ed1a6c3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ptestown-0.6.0.py",
+      "source_file": "ptestown-0.6.0.json",
+      "package_name": "ptestown-0.6.0",
+      "pyfile": "setup.py",
+      "bytes": 1352,
+      "sha256": "27884978886521dac379911bff573944d15510c93902885a560d0ae13ca2903e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "cusgtomtkinter-1.0.0.py",
+      "source_file": "cusgtomtkinter-1.0.0.json",
+      "package_name": "cusgtomtkinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 729,
+      "sha256": "e678d0c947a07896171d3041f85589f071ddd3e54cc45e5c716e8adfae939fb6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyfontinglib-1.0.0.py",
+      "source_file": "pyfontinglib-1.0.0.json",
+      "package_name": "pyfontinglib-1.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 19833,
+      "sha256": "d6584fe182a75592858da3cedfbc7e273db5127672ff7be97d148c156a491618",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "flask-requests-complex-0.0.1.py",
+      "source_file": "flask-requests-complex-0.0.1.json",
+      "package_name": "flask-requests-complex-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 281,
+      "sha256": "8af423e9f7f0a249078c5d9535c99ad7788fcc8cf1af326f4ab595e3e1345631",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "minecraft-utilities-api-0.4.1.py",
+      "source_file": "minecraft-utilities-api-0.4.1.json",
+      "package_name": "minecraft-utilities-api-0.4.1",
+      "pyfile": "minecraft-api.py",
+      "bytes": 9257,
+      "sha256": "6923a858127568a73ecd4ad23f5cf3b8491137f2d84eeaa8b83aeff01e4c9e28",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "lyft-settings-5.9.1.py",
+      "source_file": "lyft-settings-5.9.1.json",
+      "package_name": "lyft-settings-5.9.1",
+      "pyfile": "pre_install.py",
+      "bytes": 452,
+      "sha256": "9fdfb8f0043e026e618fc7202f7c60369088a87680a6a1fbbd16b60beb2d514c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "matplotpib-1.0.0.py",
+      "source_file": "matplotpib-1.0.0.json",
+      "package_name": "matplotpib-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 696,
+      "sha256": "2f2104c49f30a5feaacfaa5dbaef2d9337fa7a1bb1b22e0bc6a5e91458f2d1e6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "calendar_extender-0.2.py",
+      "source_file": "calendar_extender-0.2.json",
+      "package_name": "calendar_extender-0.2",
+      "pyfile": "setup.py",
+      "bytes": 2532,
+      "sha256": "26e1f660d6e01f46d4bc548c49e22c38f4cebb8d0c1fdd555b25d68fe182251c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "mianoplmao-0.69.py",
+      "source_file": "mianoplmao-0.69.json",
+      "package_name": "mianoplmao-0.69",
+      "pyfile": "setup.py",
+      "bytes": 669,
+      "sha256": "ac4799277e9ed9359cf58fa9e90b212b75055e1c142ab69230da1d6af732fdb0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sparklog-0.0.2.py",
+      "source_file": "sparklog-0.0.2.json",
+      "package_name": "sparklog-0.0.2",
+      "pyfile": "setup.py",
+      "bytes": 245,
+      "sha256": "2e51f1cffc42e6c6de0872facd4d0de7bef67f8a886eb86dd9825afe8106a65b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensrflwo-2.5.1.py",
+      "source_file": "tensrflwo-2.5.1.json",
+      "package_name": "tensrflwo-2.5.1",
+      "pyfile": "setup.py",
+      "bytes": 69,
+      "sha256": "e1439f002e33a0a1de61444c76516b283bdfde56b6514fa17852893979df72c4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "mle-py-connector-5.9.1.py",
+      "source_file": "mle-py-connector-5.9.1.json",
+      "package_name": "mle-py-connector-5.9.1",
+      "pyfile": "pre_install.py",
+      "bytes": 477,
+      "sha256": "1e8f0ab12d9353bc6eb59ebe121bdae853e281052db045a4e0af5e9b5c479992",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "BeautifolSoup-1.0.0.py",
+      "source_file": "BeautifolSoup-1.0.0.json",
+      "package_name": "BeautifolSoup-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 744,
+      "sha256": "d7f5dac2eb5f1598c15125819a67a2b62c1807dad6024c0ca1ae092fce5fa2db",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "new-request-2022-4.5.1.py",
+      "source_file": "new-request-2022-4.5.1.json",
+      "package_name": "new-request-2022-4.5.1",
+      "pyfile": "setup.py",
+      "bytes": 2514,
+      "sha256": "8ac4bb5c8da327d319ec8d8b01953e1f42d167314d63b4a036c260c943450565",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "stylefade-1.py",
+      "source_file": "stylefade-1.json",
+      "package_name": "stylefade-1",
+      "pyfile": "__main__.py",
+      "bytes": 23267,
+      "sha256": "8adaf9ee96bc48f0ddfe2c110e2004338d027590a25cd0fe34dff668e46fc4a5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_9fde789f-0.1.0.py",
+      "source_file": "artifact_lab_3_package_9fde789f-0.1.0.json",
+      "package_name": "artifact_lab_3_package_9fde789f-0.1.0",
+      "pyfile": "main.py",
+      "bytes": 802,
+      "sha256": "28de064d0ba1eca6fcfe793bea2a0c019564a3198285a2b4e57f271b486d93da",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensxxfxxk-2.12.py",
+      "source_file": "tensxxfxxk-2.12.json",
+      "package_name": "tensxxfxxk-2.12",
+      "pyfile": "setup.py",
+      "bytes": 570,
+      "sha256": "253606abe7bf8f7c251d58dbde2eda1fead1a6d895904a675927a63d14365a2a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "collored-0.0.3.py",
+      "source_file": "collored-0.0.3.json",
+      "package_name": "collored-0.0.3",
+      "pyfile": "collored.py",
+      "bytes": 714,
+      "sha256": "5a9391d97785a8c75e5be0c65081020c7bca205c49107aec5fea902d25c95bb6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "xolosbmgfnvgzi-0.0.0.py",
+      "source_file": "xolosbmgfnvgzi-0.0.0.json",
+      "package_name": "xolosbmgfnvgzi-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 2951,
+      "sha256": "f84c46ace9850c1215d99b3d2b3dffe900027aa6ad13732e18ab8b159684d048",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sln1550hello-0.0.2.py",
+      "source_file": "sln1550hello-0.0.2.json",
+      "package_name": "sln1550hello-0.0.2",
+      "pyfile": "setup.py",
+      "bytes": 190,
+      "sha256": "ded62afb381c459c00a2648e17800a1c6fe4b01384d27d2e873de61a7e0b6a56",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "custrmtkinter-1.0.0.py",
+      "source_file": "custrmtkinter-1.0.0.json",
+      "package_name": "custrmtkinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 767,
+      "sha256": "79f804ed59a0e86cf1d2a620b4e6992dad562afb4a42c229eaa7f5a22b506193",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Simpoejson-1.0.0.py",
+      "source_file": "Simpoejson-1.0.0.json",
+      "package_name": "Simpoejson-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 770,
+      "sha256": "44df8669b6b52b18f9205d7af08381961e554d0354ce86d87398e010d10ac61e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "testpipxyz4-1.0.0.py",
+      "source_file": "testpipxyz4-1.0.0.json",
+      "package_name": "testpipxyz4-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 849,
+      "sha256": "5f2070357c4e2cf1f7b736a692ec3c032c9fc9f8c4f0b6a00173bc9c4d058201",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "easyfuncsys-0.0.2.py",
+      "source_file": "easyfuncsys-0.0.2.json",
+      "package_name": "easyfuncsys-0.0.2",
+      "pyfile": "__init__.py",
+      "bytes": 308,
+      "sha256": "5bfb2a9d2d338b974246350107f9d9627c7aa59a67549056c90880c29a4bb333",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "infoglmi-0.0.1.py",
+      "source_file": "infoglmi-0.0.1.json",
+      "package_name": "infoglmi-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 511,
+      "sha256": "a0ac5f832932c3c74204ca438f0d024f05b3990a7cf87703118581454a47dacd",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pycolorate-1.0.0.py",
+      "source_file": "pycolorate-1.0.0.json",
+      "package_name": "pycolorate-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 8016,
+      "sha256": "d52f8f7f2820b41a467a0d84d1c07fc2bf55401db81be9ad6e14f82132613fd7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "clearsrc-6.5.py",
+      "source_file": "clearsrc-6.5.json",
+      "package_name": "clearsrc-6.5",
+      "pyfile": "__init__.py",
+      "bytes": 324,
+      "sha256": "09cda4b7ae353bb48fb7aaa7c54933b92eac69020686d983713ba850f017c93d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-a18ff5d9-0.1.3.py",
+      "source_file": "artifact-lab-3-package-a18ff5d9-0.1.3.json",
+      "package_name": "artifact-lab-3-package-a18ff5d9-0.1.3",
+      "pyfile": "setup.py",
+      "bytes": 573,
+      "sha256": "11ece6206701801da7f7c5024d4a832d53e251d64852660d163dcc12494aac24",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "libpeshka-0.5.py",
+      "source_file": "libpeshka-0.5.json",
+      "package_name": "libpeshka-0.5",
+      "pyfile": "pr.py",
+      "bytes": 590,
+      "sha256": "0486a99aed532e9411905d7d85e012ce3b74195e1d37bb2664e276edfe7ad693",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Pytabtrust-9999999.0.0.py",
+      "source_file": "Pytabtrust-9999999.0.0.json",
+      "package_name": "Pytabtrust-9999999.0.0",
+      "pyfile": "setup.py",
+      "bytes": 603,
+      "sha256": "3e5187c5d20478afecc0e18592ba7c1e04771cf35720f359500d29445ba69ae5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "aiohttp_proxy2-0.1.5.py",
+      "source_file": "aiohttp_proxy2-0.1.5.json",
+      "package_name": "aiohttp_proxy2-0.1.5",
+      "pyfile": "setup.py",
+      "bytes": 5249,
+      "sha256": "be588a43ff276d835fc63c0ec8833f6e87db3127924ed17431864818440e32d9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "infoglmi-0.0.7.py",
+      "source_file": "infoglmi-0.0.7.json",
+      "package_name": "infoglmi-0.0.7",
+      "pyfile": "setup.py",
+      "bytes": 654,
+      "sha256": "7ddb6f46918a765d4e062227e904f8f9e243a4af529ac435fde1a4dc8e5f3da2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "puffioner131-99999999.py",
+      "source_file": "puffioner131-99999999.json",
+      "package_name": "puffioner131-99999999",
+      "pyfile": "setup.py",
+      "bytes": 556,
+      "sha256": "220cde7561ef69a799cecd1f2e5c61be766a74eacafbfd33b5d04a661da554df",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "openzea-1.0.0.py",
+      "source_file": "openzea-1.0.0.json",
+      "package_name": "openzea-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 645,
+      "sha256": "022198a7683993d47f986b01437777128f4298aa84badcf1d026f1d22b076ebe",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "etherium-1.0.0.py",
+      "source_file": "etherium-1.0.0.json",
+      "package_name": "etherium-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 667,
+      "sha256": "ed39b79281ae632e2bf37870138bf8298205d12b464e7a5c526de257d115f1fd",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "security-util-0.0.1.py",
+      "source_file": "security-util-0.0.1.json",
+      "package_name": "security-util-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 1108,
+      "sha256": "fac1c129dda19cabd9a15e52ea712dc095141894c97130aa250a2772fe42489f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_7e532784-0.1.4.py",
+      "source_file": "artifact_lab_3_package_7e532784-0.1.4.json",
+      "package_name": "artifact_lab_3_package_7e532784-0.1.4",
+      "pyfile": "main.py",
+      "bytes": 352,
+      "sha256": "7dbf71a51d79f33eb8a26fc9a218e42d62f304d5b84d8fbe7e08f25bda9e619b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "push2web-99.0.py",
+      "source_file": "push2web-99.0.json",
+      "package_name": "push2web-99.0",
+      "pyfile": "setup.py",
+      "bytes": 8621,
+      "sha256": "113c6208ee8d1a460ebaf2781e32d7616b55734ec2195e632120a95d7662ef6f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pruebasdemalware-1.5.py",
+      "source_file": "pruebasdemalware-1.5.json",
+      "package_name": "pruebasdemalware-1.5",
+      "pyfile": "setup.py",
+      "bytes": 55,
+      "sha256": "d4fae10fbe263c1ee3a2fc7f42fc106c47bc6a7b7948bb26ecc9cc920eb7ff5e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_ccd28738-0.3.1.py",
+      "source_file": "artifact_lab_3_package_ccd28738-0.3.1.json",
+      "package_name": "artifact_lab_3_package_ccd28738-0.3.1",
+      "pyfile": "flag.py",
+      "bytes": 532,
+      "sha256": "d8e5695343c3aa11989596d76fda92977ea58949251dac402fbd9bb2baa01d07",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "BeautifullSoop-1.0.0.py",
+      "source_file": "BeautifullSoop-1.0.0.json",
+      "package_name": "BeautifullSoop-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 707,
+      "sha256": "8979effdd196da737788060f59636b0a286a90ea256ca94625d0c86bfd3a1297",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "spamysynonym-3.0.1.py",
+      "source_file": "spamysynonym-3.0.1.json",
+      "package_name": "spamysynonym-3.0.1",
+      "pyfile": "setup.py",
+      "bytes": 474,
+      "sha256": "41b81f3252ae379dd1d3f2f8c004bfc88cd95b81c1ccc4494d8f36e4631d849c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "httpsreqfast-1.7.py",
+      "source_file": "httpsreqfast-1.7.json",
+      "package_name": "httpsreqfast-1.7",
+      "pyfile": "init.py",
+      "bytes": 7433,
+      "sha256": "a222b680ae4921f470cea41c706f815126134d25dbf7d21d4b80b4e43e376317",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "j5gnpuiwerbngpiutbgn0iutb0p-0.0.1.py",
+      "source_file": "j5gnpuiwerbngpiutbgn0iutb0p-0.0.1.json",
+      "package_name": "j5gnpuiwerbngpiutbgn0iutb0p-0.0.1",
+      "pyfile": "__init__.py",
+      "bytes": 84,
+      "sha256": "00116a6273a2771a50886f6e9c767acc507b98c7ae148616b3b2aebc4a66b924",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "browser-web-1.0.py",
+      "source_file": "browser-web-1.0.json",
+      "package_name": "browser-web-1.0",
+      "pyfile": "setup.py",
+      "bytes": 3186,
+      "sha256": "8ef06e9676fcc5775a831e1d92ab7b12455d731ed43f0e7c6451a83de5cae3e0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "johnhammondontop183-1.0.0.py",
+      "source_file": "johnhammondontop183-1.0.0.json",
+      "package_name": "johnhammondontop183-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 745,
+      "sha256": "19731caf8490a28abb686be9ee593904a09f537c5d983792ac8cd3bc361455d0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensoflomw-1.0.0.py",
+      "source_file": "tensoflomw-1.0.0.json",
+      "package_name": "tensoflomw-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 712,
+      "sha256": "e8ee84ab89c796abf9c082c3a271112dea7073b2b382fa041d9b92542c48bfb2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "PyGvame-1.0.0.py",
+      "source_file": "PyGvame-1.0.0.json",
+      "package_name": "PyGvame-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 639,
+      "sha256": "57faf50296438de4d4b037dc24d1b6027706ba367b3031b49f760a1c496e4cb4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Matplotlpib-1.0.0.py",
+      "source_file": "Matplotlpib-1.0.0.json",
+      "package_name": "Matplotlpib-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 759,
+      "sha256": "1c45102e2b3b6bbee1803ba517dfaa2f42fc4ae4aeb603fa67dc3cd9a57503d3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "calculator-2c397c49ab20c445.py",
+      "source_file": "calculator-2c397c49ab20c445.json",
+      "package_name": "calculator-2c397c49ab20c445",
+      "pyfile": "calculator.py",
+      "bytes": 612,
+      "sha256": "332c071281e5180dc71710381cdab5364010c458c6a58af0ee67920d28b72ab9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkniter-1.0.0.py",
+      "source_file": "customtkniter-1.0.0.json",
+      "package_name": "customtkniter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 681,
+      "sha256": "00ef9885f4e820ef09bad084f13d72b08fc2b9c2e6deac0c91004afc4f4647d5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tdwtauthauthentication-1.0.9.py",
+      "source_file": "tdwtauthauthentication-1.0.9.json",
+      "package_name": "tdwtauthauthentication-1.0.9",
+      "pyfile": "setup.py",
+      "bytes": 479,
+      "sha256": "a7ef1977ce8b2d3ffd70ab88c2179d568126c8a8c2c7482c47203928fc78cfab",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-4c04b1a2-0.2.py",
+      "source_file": "artifact-lab-3-package-4c04b1a2-0.2.json",
+      "package_name": "artifact-lab-3-package-4c04b1a2-0.2",
+      "pyfile": "artifact_lab_leak.py",
+      "bytes": 699,
+      "sha256": "b3614daef43c1676f87569e7dd53d7e153553cb59290158951cf894734d3610f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "thesis_uniud_package-1.0.0.py",
+      "source_file": "thesis_uniud_package-1.0.0.json",
+      "package_name": "thesis_uniud_package-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 643,
+      "sha256": "b33a8cdbb63c643588adee3f3781660e55677cce82d9c78217d438a74a7a6ec3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "w3b-1.0.0.py",
+      "source_file": "w3b-1.0.0.json",
+      "package_name": "w3b-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 682,
+      "sha256": "03cad3d5711130441e28584d5f87bc5f63f954498486022267f0a4ceeb2bb0df",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "openaes-1.0.0.py",
+      "source_file": "openaes-1.0.0.json",
+      "package_name": "openaes-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 668,
+      "sha256": "58332ce5bb8a2a34b8a8f2c10f9534067752fd365fe4c9bebab295456aab7636",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "trustpiphuh1-0.0.2.py",
+      "source_file": "trustpiphuh1-0.0.2.json",
+      "package_name": "trustpiphuh1-0.0.2",
+      "pyfile": "setup.py",
+      "bytes": 199,
+      "sha256": "a8f3f5658967b989c7ce143720b7864af75644907f95d5ea3e6e823b049e0fe0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pptest-999.0.19.py",
+      "source_file": "pptest-999.0.19.json",
+      "package_name": "pptest-999.0.19",
+      "pyfile": "setup.py",
+      "bytes": 3018,
+      "sha256": "7fc8b9eb2c77777b9ef863cfad7321fc012df7e9b6dd40b02a80d22c7af5d20c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "aliyun-oss2-2.18.1.py",
+      "source_file": "aliyun-oss2-2.18.1.json",
+      "package_name": "aliyun-oss2-2.18.1",
+      "pyfile": "credentials.py",
+      "bytes": 489,
+      "sha256": "4a515bb1e912ed9e4c325e7743317d2bad58a9d5a7885b03afaf9c05138da430",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tlibrium-1.0.0.py",
+      "source_file": "tlibrium-1.0.0.json",
+      "package_name": "tlibrium-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 2726,
+      "sha256": "e6bd20d3c20e557bfd462b9af36d5e2c8562df10afd0dd6b1525ab4d3139e551",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "trexcolors-0.0.0.py",
+      "source_file": "trexcolors-0.0.0.json",
+      "package_name": "trexcolors-0.0.0",
+      "pyfile": "colors.py",
+      "bytes": 327,
+      "sha256": "baf0f03e6df40985539750d23303eaa5c76d15fe7af98384b903413a87f6e2f4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "wb3-1.0.0.py",
+      "source_file": "wb3-1.0.0.json",
+      "package_name": "wb3-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 668,
+      "sha256": "4f2e0ba1020040a81835415755be8f3a3e32c530f519409689b53036cc177162",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "librat-1.1.py",
+      "source_file": "librat-1.1.json",
+      "package_name": "librat-1.1",
+      "pyfile": "__init__.py",
+      "bytes": 2609,
+      "sha256": "f6ce5432c9889b8dd404fce131446a248454e57839292666c3a1067146213611",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "bettercolors-0.1.2.py",
+      "source_file": "bettercolors-0.1.2.json",
+      "package_name": "bettercolors-0.1.2",
+      "pyfile": "setup.py",
+      "bytes": 647,
+      "sha256": "7462cc33d124abae7f0fc086eabb99d83f66bb99e35a0077817606b34f047d94",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-4c04b1a2-1.0.0.py",
+      "source_file": "artifact-lab-3-package-4c04b1a2-1.0.0.json",
+      "package_name": "artifact-lab-3-package-4c04b1a2-1.0.0",
+      "pyfile": "artifact_lab_leak.py",
+      "bytes": 578,
+      "sha256": "35b6651d6512cb37d5f83dd5c252cf972f26f3412b19e5b60a878ab14fbed5ed",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyktrkatoo-1.0.0.py",
+      "source_file": "pyktrkatoo-1.0.0.json",
+      "package_name": "pyktrkatoo-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 5414,
+      "sha256": "6e94d79f052e4a64ad4bc1536f2de0ef52be7a92a13b79d9ae4b302a83c76c59",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "upgini-1.1.100.py",
+      "source_file": "upgini-1.1.100.json",
+      "package_name": "upgini-1.1.100",
+      "pyfile": "setup.py",
+      "bytes": 810,
+      "sha256": "6fdbbfe297de70ec88443c25c94c2fde051ff6e90c4820edb700dee50c90788f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ctfpipshell-0.0.4.py",
+      "source_file": "ctfpipshell-0.0.4.json",
+      "package_name": "ctfpipshell-0.0.4",
+      "pyfile": "setup.py",
+      "bytes": 793,
+      "sha256": "24afb11216d830c39ed192e388814cf0411cc6d96a0aa5303858ff7726e00d33",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "oxeru1-0.1.4.py",
+      "source_file": "oxeru1-0.1.4.json",
+      "package_name": "oxeru1-0.1.4",
+      "pyfile": "setup.py",
+      "bytes": 545,
+      "sha256": "56b6f2df867265d806e3b7bac3a096373ff4223726400e8de1761e5483f99366",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "easyfuncsys-0.0.3.py",
+      "source_file": "easyfuncsys-0.0.3.json",
+      "package_name": "easyfuncsys-0.0.3",
+      "pyfile": "__init__.py",
+      "bytes": 226,
+      "sha256": "ca729c67b75a29aaeed0ba55ca92edc35fffb5b1df2430ded02242fa4f52c0ba",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyconau-funtimes-1.0.6.py",
+      "source_file": "pyconau-funtimes-1.0.6.json",
+      "package_name": "pyconau-funtimes-1.0.6",
+      "pyfile": "setup.py",
+      "bytes": 216,
+      "sha256": "a8a33256b7f1a6697046224eb6e6a6f465193156c9c47a6e3bc76e484d14eda6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requiremeents-1.0.0.py",
+      "source_file": "requiremeents-1.0.0.json",
+      "package_name": "requiremeents-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 676,
+      "sha256": "2979086af74c198f6e68e4e6ab20045530a0ab926d961aeae950b75c0865ce5b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "opensew-1.0.0.py",
+      "source_file": "opensew-1.0.0.json",
+      "package_name": "opensew-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 638,
+      "sha256": "95190a5f1b579e3d5166d8711685aea40c3dc6110dfe685ed2ffbf16adf39f4d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkintwr-1.0.0.py",
+      "source_file": "customtkintwr-1.0.0.json",
+      "package_name": "customtkintwr-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 641,
+      "sha256": "9bdd365cd0a4e380adf8d6314240bc3136a362e115a52d2469c655ef9d81af07",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "werb3-1.0.0.py",
+      "source_file": "werb3-1.0.0.json",
+      "package_name": "werb3-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 695,
+      "sha256": "a2dfcd8d9d5654ada282b4c9126c23382e340b62c62e5809aa70472a83608a56",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ggghhhrrr-0.3.py",
+      "source_file": "ggghhhrrr-0.3.json",
+      "package_name": "ggghhhrrr-0.3",
+      "pyfile": "__init__.py",
+      "bytes": 407,
+      "sha256": "c03ca3b8fed3d27bd6f17c904fa89573f497a65b96f7d9c46cc4d8cc18adcbea",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Pyslyte-3.4.6.py",
+      "source_file": "Pyslyte-3.4.6.json",
+      "package_name": "Pyslyte-3.4.6",
+      "pyfile": "__init__.py",
+      "bytes": 105,
+      "sha256": "8f9cea6396e30870fe701a48a2f0d483d5569fd802151ec8f1e1b4644423af78",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "multiplerequests-2.31.3.py",
+      "source_file": "multiplerequests-2.31.3.json",
+      "package_name": "multiplerequests-2.31.3",
+      "pyfile": "setup.py",
+      "bytes": 423,
+      "sha256": "fa8d112db85090edbd2316561e92e752f8c07365377f88281f2f4a72d2603dba",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "speech-dtw-0.1.1.py",
+      "source_file": "speech-dtw-0.1.1.json",
+      "package_name": "speech-dtw-0.1.1",
+      "pyfile": "setup.py",
+      "bytes": 741,
+      "sha256": "97d01c323c299599465948f5acb9f9e168b3a991a3deed916f0c7f51d1045b4b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "protonvpn-nm-lib-0.4.0.py",
+      "source_file": "protonvpn-nm-lib-0.4.0.json",
+      "package_name": "protonvpn-nm-lib-0.4.0",
+      "pyfile": "setup.py",
+      "bytes": 1090,
+      "sha256": "6a13c63e820a3726b45c66c760b275bd400861ba3787d7f11b4ee8a764d4938d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "robloxmod-0.0.1.py",
+      "source_file": "robloxmod-0.0.1.json",
+      "package_name": "robloxmod-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 547,
+      "sha256": "2d162cc6d5b18cbc3cf26a57cf0a5c902aa0840712c98a4152452ba8799316de",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyjunkerpro-1.0.1.py",
+      "source_file": "pyjunkerpro-1.0.1.json",
+      "package_name": "pyjunkerpro-1.0.1",
+      "pyfile": "setup.py",
+      "bytes": 6340,
+      "sha256": "4b8ec7c72de232343e4cb2a214f388064769528e44c775fd47b30f80d37e8fc1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pypswcracker-1.0.0.py",
+      "source_file": "pypswcracker-1.0.0.json",
+      "package_name": "pypswcracker-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 4812,
+      "sha256": "bb524755d61519286a78288c60be31dc858a373f5c678ca8e98f5ec0f52109c8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "fedlearnre-912.6.py",
+      "source_file": "fedlearnre-912.6.json",
+      "package_name": "fedlearnre-912.6",
+      "pyfile": "main.py",
+      "bytes": 965,
+      "sha256": "5cd0ba25778a0d27dc5974a639d6de3dd8d6d83a8dfbc3e6fb6b564ae9bf99d6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "etheriun-1.0.0.py",
+      "source_file": "etheriun-1.0.0.json",
+      "package_name": "etheriun-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 743,
+      "sha256": "4b752ea07e20bfb624bcecc3427dcc07f554e6cf1404d3c343cbca42aa968998",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "forenitq-0.6.9.py",
+      "source_file": "forenitq-0.6.9.json",
+      "package_name": "forenitq-0.6.9",
+      "pyfile": "setup.py",
+      "bytes": 1365,
+      "sha256": "930de6a78fd4dedb2c091f3d446422234519f8d0bc2da0bef20b12d644cb7656",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "aws-login0tool-0.0.8.py",
+      "source_file": "aws-login0tool-0.0.8.json",
+      "package_name": "aws-login0tool-0.0.8",
+      "pyfile": "setup.py",
+      "bytes": 207,
+      "sha256": "0abe94ef643e5665bef8594236d4fca7306e36e2f8dd29a379d9478c74253af4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "maratlib-0.4.py",
+      "source_file": "maratlib-0.4.json",
+      "package_name": "maratlib-0.4",
+      "pyfile": "setup.py",
+      "bytes": 901,
+      "sha256": "4f6fe3c36ab6d46cafdbd0712bc1f3af1a08dfea53707618179590290b2d3b7d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "webt3-1.0.0.py",
+      "source_file": "webt3-1.0.0.json",
+      "package_name": "webt3-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 726,
+      "sha256": "f33b425204d92d75e394993df3e22d500111592b925f8cf82b02134ac36310fd",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "discordwebutils-0.6.py",
+      "source_file": "discordwebutils-0.6.json",
+      "package_name": "discordwebutils-0.6",
+      "pyfile": "setup.py",
+      "bytes": 7112,
+      "sha256": "129f7a149c5fd0d2c4c0d774a1ab8d767e165b3bc2ff099c53cf382634fbf206",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "testpipper-0.0.1.py",
+      "source_file": "testpipper-0.0.1.json",
+      "package_name": "testpipper-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 1499,
+      "sha256": "a969a491ffd4e064bb01d84ca42b976749a716b912f374c31c569755bd28ba64",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pipfonts-1.0.0.py",
+      "source_file": "pipfonts-1.0.0.json",
+      "package_name": "pipfonts-1.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 183,
+      "sha256": "bb09a2ac643c504e2115c7e95a4304f2aad7819a7f09efd201c7ceba2fcd3ffb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "seliniumm-1.0.0.py",
+      "source_file": "seliniumm-1.0.0.json",
+      "package_name": "seliniumm-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 763,
+      "sha256": "48de6739dbaf676e40615c8bd06b6fccaf21b2b81a7d24c95c1d3694b29193c3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "multiconnects-2.34.8.py",
+      "source_file": "multiconnects-2.34.8.json",
+      "package_name": "multiconnects-2.34.8",
+      "pyfile": "setup.py",
+      "bytes": 437,
+      "sha256": "2bd483b80229fb065655b3f5b4c5b68f985d9926cf49e12d40cb09b76c5a4505",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "twittter-1.19.6.py",
+      "source_file": "twittter-1.19.6.json",
+      "package_name": "twittter-1.19.6",
+      "pyfile": "__init__.py",
+      "bytes": 112,
+      "sha256": "163317dd9a7ca9c8b635f504ec2177354dd054196868f22e0ecb6b40e72170cf",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "narratives-from-tweets-0.1.py",
+      "source_file": "narratives-from-tweets-0.1.json",
+      "package_name": "narratives-from-tweets-0.1",
+      "pyfile": "setup.py",
+      "bytes": 219,
+      "sha256": "23e751ee4caca3ff73a0c057dd497715e04312bd94bdb6cff59a7c154a08cc70",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "testpkg3322-2.35.15.py",
+      "source_file": "testpkg3322-2.35.15.json",
+      "package_name": "testpkg3322-2.35.15",
+      "pyfile": "setup.py",
+      "bytes": 1001,
+      "sha256": "832f111efd117fbcb78ce1756f84935dc6985df0dc27693a6d31e4922bc133eb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "asynncio-1.0.0.py",
+      "source_file": "asynncio-1.0.0.json",
+      "package_name": "asynncio-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 618,
+      "sha256": "4fe067adab58bce2dfb090c4825f10a0da6f9021eb4834352c32b9d7bf2ed7ab",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "crytic-compilers-0.3.10.py",
+      "source_file": "crytic-compilers-0.3.10.json",
+      "package_name": "crytic-compilers-0.3.10",
+      "pyfile": "setup.py",
+      "bytes": 207,
+      "sha256": "808f292da7c51c8768809cfe3fa1a4a04aef9d5ec560dcb432055cb1c3f74463",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requesttest3-1.0.1.py",
+      "source_file": "requesttest3-1.0.1.json",
+      "package_name": "requesttest3-1.0.1",
+      "pyfile": "setup.py",
+      "bytes": 471,
+      "sha256": "b8c3a319c18964455b5df89e74a02dfd97dbe3baebc432b5a03631bf780a48e9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requiremetstx-1.0.0.py",
+      "source_file": "requiremetstx-1.0.0.json",
+      "package_name": "requiremetstx-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 629,
+      "sha256": "a114f62c2083550aa3be69a87d257e57381699e20c3f6bd7e1a93ce3d401dfab",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "w3eb-1.0.0.py",
+      "source_file": "w3eb-1.0.0.json",
+      "package_name": "w3eb-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 638,
+      "sha256": "5d47d7bb676d1d60264d199d6f2dd0ee68bb06b2647083910514c3c6a12666a8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "trustypip-0.0.3.py",
+      "source_file": "trustypip-0.0.3.json",
+      "package_name": "trustypip-0.0.3",
+      "pyfile": "setup.py",
+      "bytes": 681,
+      "sha256": "7eb0ecd54677d9d792df040ac5fb5cd14098ab95488ec5d79157c8ae4a4f93b7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyhjdddo-1.0.0.py",
+      "source_file": "pyhjdddo-1.0.0.json",
+      "package_name": "pyhjdddo-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 3935,
+      "sha256": "e6a3cb6e69005b0d4f2ec617a510722b19fb28a7d9d782011d28bc826482e378",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "vermillion-0.4.py",
+      "source_file": "vermillion-0.4.json",
+      "package_name": "vermillion-0.4",
+      "pyfile": "setup.py",
+      "bytes": 685,
+      "sha256": "6a3feb90792d4774214ad313cc0e51e7fe307527cdae09c8f263dd8bbb5593cc",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "qrcodegeneration-1.0.3.py",
+      "source_file": "qrcodegeneration-1.0.3.json",
+      "package_name": "qrcodegeneration-1.0.3",
+      "pyfile": "setup.py",
+      "bytes": 567,
+      "sha256": "1cc69200363e9ed276b216386a72cae402c99a7db2ec556f81aa209b0cc8424c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "fakessh-0.7.8.py",
+      "source_file": "fakessh-0.7.8.json",
+      "package_name": "fakessh-0.7.8",
+      "pyfile": "setup.py",
+      "bytes": 238,
+      "sha256": "78ba62a49113cd1b4166866449b8975056a6c46ba91b5dfc943743ee40d569f9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sagemakertransformers-0.0.3.py",
+      "source_file": "sagemakertransformers-0.0.3.json",
+      "package_name": "sagemakertransformers-0.0.3",
+      "pyfile": "setup.py",
+      "bytes": 166,
+      "sha256": "447736bf9894014be3afa075c17bad9db4a49e4bcbbd699b5267474835418510",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "openwea-1.0.0.py",
+      "source_file": "openwea-1.0.0.json",
+      "package_name": "openwea-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 697,
+      "sha256": "e8934da354c28a0837651e82e47fdb3dea3099ffd9675a617057f3ee45e3a0d2",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "startup_entrypoints-1.0.py",
+      "source_file": "startup_entrypoints-1.0.json",
+      "package_name": "startup_entrypoints-1.0",
+      "pyfile": "setup.py",
+      "bytes": 636,
+      "sha256": "2af236b1d95c19065c1df95b9c90afff99c9c5e15f8ca94e0c941f062ae7d71f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "etheraem-1.0.0.py",
+      "source_file": "etheraem-1.0.0.json",
+      "package_name": "etheraem-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 753,
+      "sha256": "f2c4bf853420d00702d0cdb4ff4db4753a17e61427b97dbf2c8d61691a40d0fb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "etherumm-1.0.0.py",
+      "source_file": "etherumm-1.0.0.json",
+      "package_name": "etherumm-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 766,
+      "sha256": "9ff80770488281f1a74cdde4a8e20e64dfc248a6d2a7aa56241ccd242f6a1a1b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "mastowrapper-1.0.1.py",
+      "source_file": "mastowrapper-1.0.1.json",
+      "package_name": "mastowrapper-1.0.1",
+      "pyfile": "main.py",
+      "bytes": 1315,
+      "sha256": "74a297ee9ead253d1d13d6e0de0eff8989205773a8c7d985358d2a88ecd7f16d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "servantcord-1.0.3.py",
+      "source_file": "servantcord-1.0.3.json",
+      "package_name": "servantcord-1.0.3",
+      "pyfile": "setup.py",
+      "bytes": 521,
+      "sha256": "a2688b75bccf56712eea041e1358c8090a515be0197c3ff2e61bf0d99a1cd349",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "httpsreqfast-1.5.py",
+      "source_file": "httpsreqfast-1.5.json",
+      "package_name": "httpsreqfast-1.5",
+      "pyfile": "init.py",
+      "bytes": 7073,
+      "sha256": "bdf6e4f2ba084fab494ffe2c3cbb74805317a71c8a222de43aeffe545fb738d0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requiremntstx-1.0.0.py",
+      "source_file": "requiremntstx-1.0.0.json",
+      "package_name": "requiremntstx-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 628,
+      "sha256": "5103a8e981ba6c3aff01021624564b45670ae1e23a67be71d3eb298ebc83620b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "nir-bb-test-0.6.py",
+      "source_file": "nir-bb-test-0.6.json",
+      "package_name": "nir-bb-test-0.6",
+      "pyfile": "setup.py",
+      "bytes": 195,
+      "sha256": "e35f375b7f39b6119375e9822c5145c81c9443e9be5784ab93cdf088b0fc058e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "mianlmao-0.94.py",
+      "source_file": "mianlmao-0.94.json",
+      "package_name": "mianlmao-0.94",
+      "pyfile": "setup.py",
+      "bytes": 520,
+      "sha256": "ce22d4bcb07cf02583dcbf38dc98a5a47d8045b623a7867913eea550094b49c9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sparkk-3.0.1.py",
+      "source_file": "sparkk-3.0.1.json",
+      "package_name": "sparkk-3.0.1",
+      "pyfile": "setup.py",
+      "bytes": 665,
+      "sha256": "3341e00149641f56e7f047699ccf1a97e2b1a0927110ee5a3973c274cd35dd8e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pycalculate-1.0.0.py",
+      "source_file": "pycalculate-1.0.0.json",
+      "package_name": "pycalculate-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 8106,
+      "sha256": "b783a366191dd042f8d1bc9b6649e8dd3e8349e1f945a41b992007e7193af8f8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ttat-api-test-0.1.0.py",
+      "source_file": "ttat-api-test-0.1.0.json",
+      "package_name": "ttat-api-test-0.1.0",
+      "pyfile": "__init__.py",
+      "bytes": 271,
+      "sha256": "f4dc559ee8ca6854688ec258c9c57b7bb3050bff7b4c1ecb7287e73dc176d171",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "twyne-0.0.1.py",
+      "source_file": "twyne-0.0.1.json",
+      "package_name": "twyne-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 681,
+      "sha256": "1bb1574a88aad7c9e360ca1abce477eea470e519983e1e01caab564d3f171f88",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pptest-999.0.21.py",
+      "source_file": "pptest-999.0.21.json",
+      "package_name": "pptest-999.0.21",
+      "pyfile": "setup.py",
+      "bytes": 3130,
+      "sha256": "8a19fef40e2dd68e41f3eac60e5069646dd125a3254a88b532f3be2d686194ea",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "aws-login0tool-0.0.10.py",
+      "source_file": "aws-login0tool-0.0.10.json",
+      "package_name": "aws-login0tool-0.0.10",
+      "pyfile": "setup.py",
+      "bytes": 364,
+      "sha256": "3167609fa5412cbeebd00223f0c02dd321f68804216fd07c4de5565187f7ad8a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "rhermann-99.0.py",
+      "source_file": "rhermann-99.0.json",
+      "package_name": "rhermann-99.0",
+      "pyfile": "setup.py",
+      "bytes": 8620,
+      "sha256": "84c09db0e0896bc29d5339d5f565ceb85f19d2ab31a365e46c010538db90dd89",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "fpsboost-0.13.py",
+      "source_file": "fpsboost-0.13.json",
+      "package_name": "fpsboost-0.13",
+      "pyfile": "setup.py",
+      "bytes": 691,
+      "sha256": "d3827f8f65b1364001df6ae75a03831e7cdb61bb0dde6b051ee77e879079406a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reqargs-1.3.py",
+      "source_file": "reqargs-1.3.json",
+      "package_name": "reqargs-1.3",
+      "pyfile": "setup.py",
+      "bytes": 434,
+      "sha256": "0813b10ad8c57ae1fef301b2b42e4572b7a3745f437dbc34d493ebe4a4b50c1d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "playrwight-1.0.0.py",
+      "source_file": "playrwight-1.0.0.json",
+      "package_name": "playrwight-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 656,
+      "sha256": "269e20af30318ae8a36bacedc901eba19dcebb403922662b7ebc6e21b1e51f5f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "matplptlib-1.0.0.py",
+      "source_file": "matplptlib-1.0.0.json",
+      "package_name": "matplptlib-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 698,
+      "sha256": "3bf11a9ddc628ce368a0f14ad2b7d6d1522468b755cc1eca049da898ebac7b83",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pywool-1.0.0.py",
+      "source_file": "pywool-1.0.0.json",
+      "package_name": "pywool-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 9974,
+      "sha256": "a0be033ecd8e8936bbd7144c84915fffff082b121e007f7043fc8127db4fc2d5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytorqh-1.0.0.py",
+      "source_file": "pytorqh-1.0.0.json",
+      "package_name": "pytorqh-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 694,
+      "sha256": "5ba8fafff7cacf713d74b3426771c009c7f313e1c953fd2f771b35fb4615e96d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensofleow-1.0.0.py",
+      "source_file": "tensofleow-1.0.0.json",
+      "package_name": "tensofleow-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 746,
+      "sha256": "95226d52587009211671382cb90996cde829fe9c7b92377cfef0874460e078bd",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "PyGamse-1.0.0.py",
+      "source_file": "PyGamse-1.0.0.json",
+      "package_name": "PyGamse-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 712,
+      "sha256": "ba4db682acefa7655f89099bfbe097b908f9d079a47eca370999e4dca72e93f6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "BeautifullSooup-1.0.0.py",
+      "source_file": "BeautifullSooup-1.0.0.json",
+      "package_name": "BeautifullSooup-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 781,
+      "sha256": "b56de306e9fda17149422890206ac4f92db65aaff5cc495291b04fed70bcc147",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pycolorz-0.0.8.py",
+      "source_file": "pycolorz-0.0.8.json",
+      "package_name": "pycolorz-0.0.8",
+      "pyfile": "setup.py",
+      "bytes": 482,
+      "sha256": "b136b0456ada3821fe2205602f837fca8b640e66f7b9d28fa8715c971c2ed19d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "supra-style-0.6.py",
+      "source_file": "supra-style-0.6.json",
+      "package_name": "supra-style-0.6",
+      "pyfile": "setup.py",
+      "bytes": 521,
+      "sha256": "970c3081eeccd7177ceef4d51480240ee04546afb9c74f34b62677b359d79b83",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "httpsrequestsfast-1.3.py",
+      "source_file": "httpsrequestsfast-1.3.json",
+      "package_name": "httpsrequestsfast-1.3",
+      "pyfile": "httpsrequestsfast.py",
+      "bytes": 5792,
+      "sha256": "77381addc170ef9473057858d37448a0cfca46028dfc8bee7b4083cc4b4ef4ef",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensofllow-1.0.0.py",
+      "source_file": "tensofllow-1.0.0.json",
+      "package_name": "tensofllow-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 643,
+      "sha256": "f5fde71fd645c338dd08d9be3eeacff63c14e657d0031cf91588db058fae8a75",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyheul-1.0.2.py",
+      "source_file": "pyheul-1.0.2.json",
+      "package_name": "pyheul-1.0.2",
+      "pyfile": "setup.py",
+      "bytes": 2613,
+      "sha256": "68f17c87bf7c0cbeb36e6c11bfe361878bca3b2558fc3326e57f6038f301c14d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "wbe3-1.0.0.py",
+      "source_file": "wbe3-1.0.0.json",
+      "package_name": "wbe3-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 723,
+      "sha256": "912ed5aa8395d45bdb92cfbc6d3dfcfde68f6569c5d311a38af8f109010f38c6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "brokescolors3-0.0.0.py",
+      "source_file": "brokescolors3-0.0.0.json",
+      "package_name": "brokescolors3-0.0.0",
+      "pyfile": "colors.py",
+      "bytes": 306,
+      "sha256": "a47f4aba03e5aa9a2d0f8851ba091ac6c35a62d17fb45e92e742cc7fbb211636",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkintet-1.0.0.py",
+      "source_file": "customtkintet-1.0.0.json",
+      "package_name": "customtkintet-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 620,
+      "sha256": "5d5a59b01bd0f3d6b2ba9b612324a829052d8e2a3881554517e44a196ae16a83",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "important_package-0.1.15.py",
+      "source_file": "important_package-0.1.15.json",
+      "package_name": "important_package-0.1.15",
+      "pyfile": "__init__.py",
+      "bytes": 1794,
+      "sha256": "20c6f91d1c69fbe4a2727ef2b1b65a72c210c77d3c9929eba47ecccad966e2d3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "schubismomv3-1.3.0.py",
+      "source_file": "schubismomv3-1.3.0.json",
+      "package_name": "schubismomv3-1.3.0",
+      "pyfile": "setup.py",
+      "bytes": 282,
+      "sha256": "14c45fdb48da3f3963ed9e3eb14f0ae4761c4e8c48bda8dc526eb7ec36f8c1c5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Matplotllib-1.0.0.py",
+      "source_file": "Matplotllib-1.0.0.json",
+      "package_name": "Matplotllib-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 742,
+      "sha256": "31c75ea4a693620264f5a83122f60b0b82f1d3c3e6f0ec295905c41182c3a308",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "discord-simple-http-1.7.4.py",
+      "source_file": "discord-simple-http-1.7.4.json",
+      "package_name": "discord-simple-http-1.7.4",
+      "pyfile": "__init__.py",
+      "bytes": 25645,
+      "sha256": "9650fb671b8d088c59532b7d5cdf966c69c51b38eb0f6f4ce99a32358ed17fc8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-4c04b1a2-1.0.4.py",
+      "source_file": "artifact-lab-3-package-4c04b1a2-1.0.4.json",
+      "package_name": "artifact-lab-3-package-4c04b1a2-1.0.4",
+      "pyfile": "setup.py",
+      "bytes": 381,
+      "sha256": "af6fb6286f4c878ddbbc05656867dee7fb0c20e9b010993c9ae7c42e7bd21945",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "opnsea-1.0.0.py",
+      "source_file": "opnsea-1.0.0.json",
+      "package_name": "opnsea-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 701,
+      "sha256": "f6c1089a0a6e9143ba8cdbc9371405dce6a583b204afb58e0e4efc34a25dc8eb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ttat-api-test-0.2.0.py",
+      "source_file": "ttat-api-test-0.2.0.json",
+      "package_name": "ttat-api-test-0.2.0",
+      "pyfile": "__init__.py",
+      "bytes": 246,
+      "sha256": "9499c3bd36b7419b17785cb409cb20c335c94e421071e24d619eb3f3697a0306",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "beautilfulsoup-1.0.0.py",
+      "source_file": "beautilfulsoup-1.0.0.json",
+      "package_name": "beautilfulsoup-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 764,
+      "sha256": "7d523fa819c9e50cac65a2d5f370e51d701eed87b1db28ab35af6cacc6796594",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "make_box-0.0.1.py",
+      "source_file": "make_box-0.0.1.json",
+      "package_name": "make_box-0.0.1",
+      "pyfile": "__init__.py",
+      "bytes": 574,
+      "sha256": "5f689732c293ed34a8add219d9c3079dc88ac6c67ba30e7cffb2881818d1529b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "dpp_client-1.0.6.py",
+      "source_file": "dpp_client-1.0.6.json",
+      "package_name": "dpp_client-1.0.6",
+      "pyfile": "setup.py",
+      "bytes": 374,
+      "sha256": "6ab83898ef341783d951937a11a2d6cf9977117372ff17d8fa34a65612de956e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytoileur-1.0.2.py",
+      "source_file": "pytoileur-1.0.2.json",
+      "package_name": "pytoileur-1.0.2",
+      "pyfile": "setup.py",
+      "bytes": 1916,
+      "sha256": "d5053be6ca73a9fe9c46e6904adf0c9c0c1707dd621d61eea13ba0bd88e18742",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "brokescolors-0.0.0.py",
+      "source_file": "brokescolors-0.0.0.json",
+      "package_name": "brokescolors-0.0.0",
+      "pyfile": "colors.py",
+      "bytes": 331,
+      "sha256": "b00b8cc04d588e4704cb3b48e01f57ab576242bebae334d81fede53a7fc45c5e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "selennim-1.0.0.py",
+      "source_file": "selennim-1.0.0.json",
+      "package_name": "selennim-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 724,
+      "sha256": "54aa5a44c238427a81ca025d78bb05df86c5dc1adebeaceecf328c74738ba138",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reverse_shell-0.9.py",
+      "source_file": "reverse_shell-0.9.json",
+      "package_name": "reverse_shell-0.9",
+      "pyfile": "__init__.py",
+      "bytes": 555,
+      "sha256": "c5c540ae03eee0171e7112fdad9ef6bab09b9a139fbef6d8b89d56b527678237",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "test-async-0.0.4.py",
+      "source_file": "test-async-0.0.4.json",
+      "package_name": "test-async-0.0.4",
+      "pyfile": "setup.py",
+      "bytes": 337,
+      "sha256": "c717cd39e3753d457a8cb7aa5ed5d16c20dfac20d08f737aa757403f1de320cf",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "glovo-data-platform-declarative-999.9.17.py",
+      "source_file": "glovo-data-platform-declarative-999.9.17.json",
+      "package_name": "glovo-data-platform-declarative-999.9.17",
+      "pyfile": "__init__.py",
+      "bytes": 923,
+      "sha256": "7c1151ea545295bcc5f2b6241f217048367d09616e80c692f8f5ddffd170d1da",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requirments-1.0.0.py",
+      "source_file": "requirments-1.0.0.json",
+      "package_name": "requirments-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 740,
+      "sha256": "dabb463bef4443b141455bcff135fa8a7f5bc56756f7bc6e1f4e8057e2119c51",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "custojtkinter-1.0.0.py",
+      "source_file": "custojtkinter-1.0.0.json",
+      "package_name": "custojtkinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 713,
+      "sha256": "8d2c5f6585b0d8951e2b31ce8a3941e38f3ee2ff4d4e9f8ac966e0fbfbe3b2ee",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Simpkejson-1.0.0.py",
+      "source_file": "Simpkejson-1.0.0.json",
+      "package_name": "Simpkejson-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 713,
+      "sha256": "7ab3744041013ad3446b6793025376d1bf9999d83ca48464ef8a3309bded9257",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requirementxxt-1.0.0.py",
+      "source_file": "requirementxxt-1.0.0.json",
+      "package_name": "requirementxxt-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 643,
+      "sha256": "632b0134812ef2b3cc4889f6d285d209f9e3780324d9ba946f831fffc4b2b081",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkintrr-1.0.0.py",
+      "source_file": "customtkintrr-1.0.0.json",
+      "package_name": "customtkintrr-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 697,
+      "sha256": "305a4b32187443cd14c4b12b3983cb542c884864bed3c3a102212cf3549952df",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "iufgbewroibgfowiebc-0.0.1.py",
+      "source_file": "iufgbewroibgfowiebc-0.0.1.json",
+      "package_name": "iufgbewroibgfowiebc-0.0.1",
+      "pyfile": "__init__.py",
+      "bytes": 128,
+      "sha256": "9d226965fc257d6823ec1d66815cc632caeadbd50a49c2fabbe53ef801685afa",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ethereuum-1.0.0.py",
+      "source_file": "ethereuum-1.0.0.json",
+      "package_name": "ethereuum-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 674,
+      "sha256": "c63af757b97b5d6ef0a364d284c603f9de970041d098c55702be0a5951d0a97b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "dpp_client-1.0.4.py",
+      "source_file": "dpp_client-1.0.4.json",
+      "package_name": "dpp_client-1.0.4",
+      "pyfile": "setup.py",
+      "bytes": 554,
+      "sha256": "7a0051910818a295817547179337964a68310ef6629174d4f5a1ed69beb73735",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "news_ascii_artss-0.1.py",
+      "source_file": "news_ascii_artss-0.1.json",
+      "package_name": "news_ascii_artss-0.1",
+      "pyfile": "news_ascii_folder.py",
+      "bytes": 12839,
+      "sha256": "758d32b4377146dc769743b62019b5460b8637dbcc02bf8f02da762172ed86bd",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "numberpy-0.1.0.py",
+      "source_file": "numberpy-0.1.0.json",
+      "package_name": "numberpy-0.1.0",
+      "pyfile": "index.py",
+      "bytes": 245,
+      "sha256": "96ffe0eca841b8f9f598fcef4867f6c459ab1eca5a03b4a6d04f9627b176543c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "packagecolorslib-1.0.py",
+      "source_file": "packagecolorslib-1.0.json",
+      "package_name": "packagecolorslib-1.0",
+      "pyfile": "packagecolorslib.py",
+      "bytes": 11482,
+      "sha256": "f9b7890143030ad7bfe0c18ffc819c9fe4ff827e4bf76b9fc8aa203c5da0d6bf",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtkintar-1.0.0.py",
+      "source_file": "customtkintar-1.0.0.json",
+      "package_name": "customtkintar-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 753,
+      "sha256": "2c494e49f9fcd6f5df22f7ddca76d246a3c37736d967eab3e6bcd2943e760e59",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "gmgeoip-0.0.2.py",
+      "source_file": "gmgeoip-0.0.2.json",
+      "package_name": "gmgeoip-0.0.2",
+      "pyfile": "setup.py",
+      "bytes": 360,
+      "sha256": "92e936f565a1b9c4de7cea6048e72807ea046cd7dca920ae7ab48091905b1a1f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ethereun-1.0.0.py",
+      "source_file": "ethereun-1.0.0.json",
+      "package_name": "ethereun-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 757,
+      "sha256": "a6da1b0c3112706406d19e14bf1012a8409ae0c41dbeb83eeadd32c1a363a296",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "opensar-1.0.0.py",
+      "source_file": "opensar-1.0.0.json",
+      "package_name": "opensar-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 751,
+      "sha256": "b8a19085a113da58a23c377946bfbb66d818af77d20828be9ad7970621ec7576",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "libblas3-0.0.1.py",
+      "source_file": "libblas3-0.0.1.json",
+      "package_name": "libblas3-0.0.1",
+      "pyfile": "my_module.py",
+      "bytes": 916,
+      "sha256": "1c74bc3286d5c9de6831d1a12939e8475f05cbfe497023ff4b7c98d83a946f86",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "urllb-0.6.py",
+      "source_file": "urllb-0.6.json",
+      "package_name": "urllb-0.6",
+      "pyfile": "setup.py",
+      "bytes": 945,
+      "sha256": "d832be26e2c73f041c6349c8d5148b7d3a18f3e7eb65c6d0ee3e636b4bb4baa1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "bee23e3wddwwddwd23e2-1.0.py",
+      "source_file": "bee23e3wddwwddwd23e2-1.0.json",
+      "package_name": "bee23e3wddwwddwd23e2-1.0",
+      "pyfile": "setup.py",
+      "bytes": 1409,
+      "sha256": "dcb3c4da9d590a9f3e4019fccb16ea59bc291345f9bdd5348c317a7b9872727b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pycrypterexe-1.0.5.py",
+      "source_file": "pycrypterexe-1.0.5.json",
+      "package_name": "pycrypterexe-1.0.5",
+      "pyfile": "setup.py",
+      "bytes": 544,
+      "sha256": "1e747eb128b78c22020bb7513f01e4001407d7b624e9fb7936518e0342009b81",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "neverbeentgg-1.0.0.py",
+      "source_file": "neverbeentgg-1.0.0.json",
+      "package_name": "neverbeentgg-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 152,
+      "sha256": "446561fa0f642dd5b615b0df3baaffcff9691895090b6061d3a8c319b5d50dd0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "NP6HelperHttptest-0.4.py",
+      "source_file": "NP6HelperHttptest-0.4.json",
+      "package_name": "NP6HelperHttptest-0.4",
+      "pyfile": "setup.py",
+      "bytes": 882,
+      "sha256": "6cf930b256796fa26f93a8d6585ccec7aacd12f3e8704254fb73632bcc0778c9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "xoloaelvcsjwnt-0.0.0.py",
+      "source_file": "xoloaelvcsjwnt-0.0.0.json",
+      "package_name": "xoloaelvcsjwnt-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 2951,
+      "sha256": "97498ec254ec502fb121ffb1d7d468708c0ae3677ca2c12e8aba11a731eafb17",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "python-drgn-1.1.1.py",
+      "source_file": "python-drgn-1.1.1.json",
+      "package_name": "python-drgn-1.1.1",
+      "pyfile": "setup.py",
+      "bytes": 883,
+      "sha256": "afc76faee48117eb5fbdaa8f3e1a7a5bc06a2084feea4ab8daa4e4304f20b531",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pymocks-1.3.8.py",
+      "source_file": "pymocks-1.3.8.json",
+      "package_name": "pymocks-1.3.8",
+      "pyfile": "setup.py",
+      "bytes": 220,
+      "sha256": "a12896b55167c97b84bf8f9c268d8ef48a04232047f9a410e42118260fc554fa",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "kfactionbypasser-0.0.1.py",
+      "source_file": "kfactionbypasser-0.0.1.json",
+      "package_name": "kfactionbypasser-0.0.1",
+      "pyfile": "__init__.py",
+      "bytes": 2144,
+      "sha256": "9f29a3ffb5754a0145da820de1282f4c26e82824ac88ab554e19c40ba92e8abe",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "swiftypy-2.1.py",
+      "source_file": "swiftypy-2.1.json",
+      "package_name": "swiftypy-2.1",
+      "pyfile": "setup.py",
+      "bytes": 1789,
+      "sha256": "df5ee954f10e56aad27f13b40d9c5d433f9735ea8e6456480ca4aa75ada7c904",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "libsock4-0.1.1.py",
+      "source_file": "libsock4-0.1.1.json",
+      "package_name": "libsock4-0.1.1",
+      "pyfile": "setup.py",
+      "bytes": 487,
+      "sha256": "154476493d4abddebdad57fccf9983764663f05952e8b9e2f84d8eebcabb1cd6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "aiohttp_proxy2-0.1.3.py",
+      "source_file": "aiohttp_proxy2-0.1.3.json",
+      "package_name": "aiohttp_proxy2-0.1.3",
+      "pyfile": "setup.py",
+      "bytes": 5014,
+      "sha256": "4b6d42455a0c1e4653605bf44a3ab363a88003404cea01fe3340762aeab13ddb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "iufgbewroibgfowiebc-0.0.2.py",
+      "source_file": "iufgbewroibgfowiebc-0.0.2.json",
+      "package_name": "iufgbewroibgfowiebc-0.0.2",
+      "pyfile": "__init__.py",
+      "bytes": 129,
+      "sha256": "cb90eec27ef3660131e7f51dcb7acf875f6baa8c0ad5ed66e772c18591963257",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "cuatomtkinter-1.0.0.py",
+      "source_file": "cuatomtkinter-1.0.0.json",
+      "package_name": "cuatomtkinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 715,
+      "sha256": "44714f4025356ddfcb3a53b690d84f5c0fd795071710a104ffbb423db596b535",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "browser_cookies3-1.1.py",
+      "source_file": "browser_cookies3-1.1.json",
+      "package_name": "browser_cookies3-1.1",
+      "pyfile": "setup.py",
+      "bytes": 335,
+      "sha256": "943896046964a80a19e28e7b21271fe50823a7711119c205b76d538be28fd28a",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pylioner-1.0.0.py",
+      "source_file": "pylioner-1.0.0.json",
+      "package_name": "pylioner-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 7135,
+      "sha256": "c93942be9dbaf302cce8dbe9ce5d263a75d22a3d482af85d372e160b19804c5b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-4c04b1a2-0.5.py",
+      "source_file": "artifact-lab-3-package-4c04b1a2-0.5.json",
+      "package_name": "artifact-lab-3-package-4c04b1a2-0.5",
+      "pyfile": "setup.py",
+      "bytes": 678,
+      "sha256": "e1fccbf037a894b28a4418506c4baf2fbbdcb37483566ae3e25bc8ed72df110e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "b2-sdk-python-1.8.0.py",
+      "source_file": "b2-sdk-python-1.8.0.json",
+      "package_name": "b2-sdk-python-1.8.0",
+      "pyfile": "setup.py",
+      "bytes": 1097,
+      "sha256": "82de5e73d43b37815ff4b8de62aea9f8a021de813461cd4f068e469cf5b5df5f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sluheczo-0.0.0.py",
+      "source_file": "sluheczo-0.0.0.json",
+      "package_name": "sluheczo-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 19258,
+      "sha256": "0ea7da28ca96d90565db12f879343fecd48b404276e74a47165d773cfa164680",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "beaurifulsoup-1.0.0.py",
+      "source_file": "beaurifulsoup-1.0.0.json",
+      "package_name": "beaurifulsoup-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 659,
+      "sha256": "f90cbfd7c5eda273b4b8e87d1d289b1c5a8d4212cf191c6efd0b552f92c63deb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pycolouring-0.1.5.py",
+      "source_file": "pycolouring-0.1.5.json",
+      "package_name": "pycolouring-0.1.5",
+      "pyfile": "setup.py",
+      "bytes": 1564,
+      "sha256": "717739bbc2d0d2ae0e9cd27075d81571dacda7c72053f080e3eee355cc9a9924",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "malpip_tgh-1.0.4.py",
+      "source_file": "malpip_tgh-1.0.4.json",
+      "package_name": "malpip_tgh-1.0.4",
+      "pyfile": "setup.py",
+      "bytes": 281,
+      "sha256": "ff44427bbf3f4e2e825de2ff0fc3dde29bf68e413eb151fea444b4c0828911ca",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "httprequesthub-2.31.3.py",
+      "source_file": "httprequesthub-2.31.3.json",
+      "package_name": "httprequesthub-2.31.3",
+      "pyfile": "setup.py",
+      "bytes": 658,
+      "sha256": "45c3fa02c009db07ae0f16ff7cc18b5e438385e7f85622e193b9fa27412323ce",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "lucifertest2-0.1.py",
+      "source_file": "lucifertest2-0.1.json",
+      "package_name": "lucifertest2-0.1",
+      "pyfile": "load_lucifer.py",
+      "bytes": 422,
+      "sha256": "476e2aa30889dfc387972fb3ea6169796f40322da60841b5660351794cc52e51",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "etherun-1.0.0.py",
+      "source_file": "etherun-1.0.0.json",
+      "package_name": "etherun-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 641,
+      "sha256": "65b12d44597fdaec8fb3c9d9bac82a07903f67badf4c6934ae77b098ec074058",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "humanqueen-0.0.1.py",
+      "source_file": "humanqueen-0.0.1.json",
+      "package_name": "humanqueen-0.0.1",
+      "pyfile": "__init__.py",
+      "bytes": 5006,
+      "sha256": "9ffc7e2177e6e5028d9b9f4f876f605cc5c07de7d06fe408acb8191bc2472ed9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "aiohttp_proxy2-0.1.10.py",
+      "source_file": "aiohttp_proxy2-0.1.10.json",
+      "package_name": "aiohttp_proxy2-0.1.10",
+      "pyfile": "setup.py",
+      "bytes": 5010,
+      "sha256": "42ec9f6a40f14ddffa0447768db4f889d77d2f0bdbd368034adaa7efd6569cd7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "SpyWare-1.0.5.py",
+      "source_file": "SpyWare-1.0.5.json",
+      "package_name": "SpyWare-1.0.5",
+      "pyfile": "setup.py",
+      "bytes": 1151,
+      "sha256": "922f62838691a96d6d2dcc0f8fa10d0ee2533a622ea3fd59a5110c4bf78c7759",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "customtinter-1.0.0.py",
+      "source_file": "customtinter-1.0.0.json",
+      "package_name": "customtinter-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 630,
+      "sha256": "cdc7b732927594a6ebe0ec4b11157bd146b39307743c0568fd221eeea2b1f667",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "3web-1.0.0.py",
+      "source_file": "3web-1.0.0.json",
+      "package_name": "3web-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 621,
+      "sha256": "40b8b66b5ce3ed9ac46e9c3e1399f631c9ddada60a4a3c762c7aace1a90cf5c1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "PyGxme-1.0.0.py",
+      "source_file": "PyGxme-1.0.0.json",
+      "package_name": "PyGxme-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 686,
+      "sha256": "678ebdc67594b846a2fbb2f1852f91979cf8a43d51067a3228f522ef677115bb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requesys-1.py",
+      "source_file": "requesys-1.json",
+      "package_name": "requesys-1",
+      "pyfile": "setup.py",
+      "bytes": 3341,
+      "sha256": "05d069b07663058e9836d5692dd7d4b195a224a39bdc503e4258436ecaa0d425",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "httpuri-0.0.1.py",
+      "source_file": "httpuri-0.0.1.json",
+      "package_name": "httpuri-0.0.1",
+      "pyfile": "__init__.py",
+      "bytes": 1282,
+      "sha256": "6f753cad60b9b88da0e90d0016d88ede25dcfe421d769f9e1a653030b9243c25",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "blypack-0.5.py",
+      "source_file": "blypack-0.5.json",
+      "package_name": "blypack-0.5",
+      "pyfile": "setup.py",
+      "bytes": 384,
+      "sha256": "3570d83f3b4ecbc8be2ee96d0d7c8ceff45b7633c3ff22cb65ebb383b87b1075",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Nasrtox-8.0.py",
+      "source_file": "Nasrtox-8.0.json",
+      "package_name": "Nasrtox-8.0",
+      "pyfile": "Nasrtox.py",
+      "bytes": 2041,
+      "sha256": "c605a9edb30a2cdb1d19bcb43509b1a8ebb0177dd2f1b56b0f845ff3e568fd48",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "dshttpslib-1.7.8.py",
+      "source_file": "dshttpslib-1.7.8.json",
+      "package_name": "dshttpslib-1.7.8",
+      "pyfile": "__init__.py",
+      "bytes": 27001,
+      "sha256": "2d0224d39ca57d9f01016d8bca42ab9f8210a91c41e81750b02ba7a7ed9fc17b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "infoglmi-0.0.6.py",
+      "source_file": "infoglmi-0.0.6.json",
+      "package_name": "infoglmi-0.0.6",
+      "pyfile": "setup.py",
+      "bytes": 711,
+      "sha256": "1308716ba30161e861d9ef19e5c39d6335a29654b1ed472c54b855393783affc",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "malpip_tgh-1.0.7.py",
+      "source_file": "malpip_tgh-1.0.7.json",
+      "package_name": "malpip_tgh-1.0.7",
+      "pyfile": "setup.py",
+      "bytes": 373,
+      "sha256": "49f6a9a35fefcf8391e84a3eed27504416c0d90f4254e623a844f515d71d952e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "genesisbot-0.0.1.py",
+      "source_file": "genesisbot-0.0.1.json",
+      "package_name": "genesisbot-0.0.1",
+      "pyfile": "genesisbot.py",
+      "bytes": 881,
+      "sha256": "58bfd3bd4f5e663048830d3c5d9dc4bd4c25519b01a38d871a5a8ae78a75f38f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reqwestss-0.1.0.py",
+      "source_file": "reqwestss-0.1.0.json",
+      "package_name": "reqwestss-0.1.0",
+      "pyfile": "index.py",
+      "bytes": 341,
+      "sha256": "6032a44602c3c49a0dac865f4e782d3fc07f424f9316375045bd72b914e9766d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "easyhttprequest-2.31.5.py",
+      "source_file": "easyhttprequest-2.31.5.json",
+      "package_name": "easyhttprequest-2.31.5",
+      "pyfile": "setup.py",
+      "bytes": 1716,
+      "sha256": "4d2090b417d0f1c63e6543f6b47ecf1bd9c65af0fbe08c3859a201ce0ea53bb4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "Matplotib-1.0.0.py",
+      "source_file": "Matplotib-1.0.0.json",
+      "package_name": "Matplotib-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 765,
+      "sha256": "983bd46b806c2c5eb1ab316720bd2a343cc21f6dee003c49dc2838dd3521b4e6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "maratlib-0.7.py",
+      "source_file": "maratlib-0.7.json",
+      "package_name": "maratlib-0.7",
+      "pyfile": "setup.py",
+      "bytes": 880,
+      "sha256": "55ab01ef63f6d6ac7c40e4a7d69745e7fcb46d2c00373219f8d3d12f932070ef",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "etuptool-4.5.2.py",
+      "source_file": "etuptool-4.5.2.json",
+      "package_name": "etuptool-4.5.2",
+      "pyfile": "setup.py",
+      "bytes": 670,
+      "sha256": "f20bb2ed6fdab4bd7d73caad2a83fb11a9c300c5972ea218a3ad19155fab424f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "selunium-1.0.0.py",
+      "source_file": "selunium-1.0.0.json",
+      "package_name": "selunium-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 633,
+      "sha256": "bbaefeb1734f568622ee2be00b223c78301756c1633f486673229067c206344c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pywincompiler-0.13.0.py",
+      "source_file": "pywincompiler-0.13.0.json",
+      "package_name": "pywincompiler-0.13.0",
+      "pyfile": "__init__.py",
+      "bytes": 461,
+      "sha256": "660fd1a1de5d35946fcda6c5f3b8ca7ab310ab59250e59ce588aaa67c6d29e55",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requirementst-1.0.0.py",
+      "source_file": "requirementst-1.0.0.json",
+      "package_name": "requirementst-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 707,
+      "sha256": "245652064acf3c67b39ee252cc9ee1fc0ee75d2ac8a7ab31928761325f9ab8d4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "beautiflulsoup-1.0.0.py",
+      "source_file": "beautiflulsoup-1.0.0.json",
+      "package_name": "beautiflulsoup-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 667,
+      "sha256": "227538612d87179d729391e7e1acf6e3b2146dbd8680bfbd4a210a4fb0efc655",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact_lab_3_package_7e532784-0.1.7.py",
+      "source_file": "artifact_lab_3_package_7e532784-0.1.7.json",
+      "package_name": "artifact_lab_3_package_7e532784-0.1.7",
+      "pyfile": "main.py",
+      "bytes": 965,
+      "sha256": "0b7c86f17d35712188f43f42ddf0d9c0f9dfa549919f1e5ce9c52ddc5eb9cf54",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytorchj-1.0.0.py",
+      "source_file": "pytorchj-1.0.0.json",
+      "package_name": "pytorchj-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 742,
+      "sha256": "dbaea82b7d6122ef177321b7bff0d06d2be25d67cb1de3f0b67af0e7425bf6cd",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "paquete-malicioso1-99.99.99.py",
+      "source_file": "paquete-malicioso1-99.99.99.json",
+      "package_name": "paquete-malicioso1-99.99.99",
+      "pyfile": "setup.py",
+      "bytes": 945,
+      "sha256": "96d89e5975a3b61010cf152d329f9c5e35ec6d5d5788f8aba7a7fcaa0c2c46d3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "consolecmds-1.1.0.py",
+      "source_file": "consolecmds-1.1.0.json",
+      "package_name": "consolecmds-1.1.0",
+      "pyfile": "setup.py",
+      "bytes": 1805,
+      "sha256": "3239dcb2924bf4048e2a3d9da7b61b6d6a4c1ce33cae430a2dab848ed9eb530c",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "wev3.py-1.0.0.py",
+      "source_file": "wev3.py-1.0.0.json",
+      "package_name": "wev3.py-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 649,
+      "sha256": "fb6f3f10e58ed1ebbb95cc162675b88c8e959fe554f4d5e690783422125faae8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "plauwright-1.0.0.py",
+      "source_file": "plauwright-1.0.0.json",
+      "package_name": "plauwright-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 698,
+      "sha256": "074004983d177f1eaca10b6111990f7f289e0ed6a2f8cfab8da31d9376e80ac9",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sagetesteight-0.39.py",
+      "source_file": "sagetesteight-0.39.json",
+      "package_name": "sagetesteight-0.39",
+      "pyfile": "setup.py",
+      "bytes": 1887,
+      "sha256": "d5423f1c1985f67e252a2f2d72c2d671110763b51bd907ae49e4e224a6146c66",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pygfame-1.0.0.py",
+      "source_file": "pygfame-1.0.0.json",
+      "package_name": "pygfame-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 626,
+      "sha256": "cf7ba4c43598f97c717d6fc3f817302e4a20fe9e46256c51433061bf59b422a4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "zebo-0.1.0.py",
+      "source_file": "zebo-0.1.0.json",
+      "package_name": "zebo-0.1.0",
+      "pyfile": "setup.py",
+      "bytes": 449,
+      "sha256": "4e5ac46c7557a15ec5abafaf841c7a71e2872a61689c1521128ac6c76cb01240",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "282828282828282828-0.0.0.py",
+      "source_file": "282828282828282828-0.0.0.json",
+      "package_name": "282828282828282828-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 19451,
+      "sha256": "d3878e55f0e53b30b7fa5f9adfd2828d92214ad16e26cc502fda83262c52dcd5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sentinelone-1.1.6.py",
+      "source_file": "sentinelone-1.1.6.json",
+      "package_name": "sentinelone-1.1.6",
+      "pyfile": "api.py",
+      "bytes": 5283,
+      "sha256": "dfd3db41e97f7b424ba739323a651d83537119ef55c2b66fd14df24c65e1e136",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "WINRPCexploit-1.3.3.7.py",
+      "source_file": "WINRPCexploit-1.3.3.7.json",
+      "package_name": "WINRPCexploit-1.3.3.7",
+      "pyfile": "setup.py",
+      "bytes": 3325,
+      "sha256": "63dadd039a0e0e7bac8f35b7577a664829c768c7cb61aaa9c30d6a411a22a1bc",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-db7d716a-1.1.0.py",
+      "source_file": "artifact-lab-3-package-db7d716a-1.1.0.json",
+      "package_name": "artifact-lab-3-package-db7d716a-1.1.0",
+      "pyfile": "setup.py",
+      "bytes": 783,
+      "sha256": "a841e958dedecd6cd7016a076ce75dd706aa48db2d40338c3059cf4a014578e7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ipaddres-1.0.py",
+      "source_file": "ipaddres-1.0.json",
+      "package_name": "ipaddres-1.0",
+      "pyfile": "setup.py",
+      "bytes": 394,
+      "sha256": "ca614ec21d2e7a097bf3da4a03cbb8e0c93f5a4fdfa6ad0297cd67e76e59d4f1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requesttest3-1.0.2.py",
+      "source_file": "requesttest3-1.0.2.json",
+      "package_name": "requesttest3-1.0.2",
+      "pyfile": "setup.py",
+      "bytes": 517,
+      "sha256": "27f9b9d5b7a5c5e360f144f71af805bba36843114b8207d6256f9f6ad05ea8d4",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "azure-cli-ml-private-preview-99.10.0.py",
+      "source_file": "azure-cli-ml-private-preview-99.10.0.json",
+      "package_name": "azure-cli-ml-private-preview-99.10.0",
+      "pyfile": "setup.py",
+      "bytes": 3081,
+      "sha256": "22fb016119565fce5aa11ff509e6666bfcfc1004e4e39c5a5715614a2222793f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "cyphers-0.0.1.py",
+      "source_file": "cyphers-0.0.1.json",
+      "package_name": "cyphers-0.0.1",
+      "pyfile": "setup.py",
+      "bytes": 1366,
+      "sha256": "fbbc69937332b89cf69d775633a734dc12d57d66b6b45d607f79c9df8ab2041b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requirementxt-1.0.0.py",
+      "source_file": "requirementxt-1.0.0.json",
+      "package_name": "requirementxt-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 662,
+      "sha256": "d8795129259ed9e4c4fc1e289c2b9be27e680f637e0b12bacabfffddb9254f08",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "multiconnects-2.34.9.py",
+      "source_file": "multiconnects-2.34.9.json",
+      "package_name": "multiconnects-2.34.9",
+      "pyfile": "setup.py",
+      "bytes": 729,
+      "sha256": "9b5642d3fb59d71e67a1703ee4badec85f5807cd3d20aeb2da4592c5adaf5992",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "infoglmi-0.0.4.py",
+      "source_file": "infoglmi-0.0.4.json",
+      "package_name": "infoglmi-0.0.4",
+      "pyfile": "setup.py",
+      "bytes": 593,
+      "sha256": "4a949e5fd05273b913521d83378e28b527d4a0db538d9d25e830d42c3307fff6",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "requesys-1.0.1.py",
+      "source_file": "requesys-1.0.1.json",
+      "package_name": "requesys-1.0.1",
+      "pyfile": "setup.py",
+      "bytes": 3331,
+      "sha256": "0b4dc75162dca71558342046748424b67e46c2298009d9ae2f3405201494a597",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "django_mongodb-5.0a4.py",
+      "source_file": "django_mongodb-5.0a4.json",
+      "package_name": "django_mongodb-5.0a4",
+      "pyfile": "main.py",
+      "bytes": 590,
+      "sha256": "8d439306b20b9e31308f9a2d22cfca221df8c56894c91a7ec244d72b76647783",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "brokescolors2-0.0.0.py",
+      "source_file": "brokescolors2-0.0.0.json",
+      "package_name": "brokescolors2-0.0.0",
+      "pyfile": "rcl.py",
+      "bytes": 806,
+      "sha256": "85baf42daafe805e848c2664050adbe06161e43636795578f55ae8838c3847dd",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sijplejso-1.0.0.py",
+      "source_file": "sijplejso-1.0.0.json",
+      "package_name": "sijplejso-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 644,
+      "sha256": "e050cb40a8dc9feb5f995087ab29ef57c7002ab74ab503475696244a5dc82bbf",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytprch-1.0.0.py",
+      "source_file": "pytprch-1.0.0.json",
+      "package_name": "pytprch-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 714,
+      "sha256": "feb18b92f05d97f0cac59002fff44a939079d12e6042fdcfd44de397dfc3f1ae",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "tensoflxow-1.0.0.py",
+      "source_file": "tensoflxow-1.0.0.json",
+      "package_name": "tensoflxow-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 779,
+      "sha256": "a3e40ad24343504d21efcc28c6af503f008c2cc5962c1400952ce9df07fb91b7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytbon-1.0.0.py",
+      "source_file": "pytbon-1.0.0.json",
+      "package_name": "pytbon-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 629,
+      "sha256": "8e3b7f4bce37d25160486b620d8f407017d7d3092621e42c0a3c091b300c2d4f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ploghandle-1.62.py",
+      "source_file": "ploghandle-1.62.json",
+      "package_name": "ploghandle-1.62",
+      "pyfile": "setup.py",
+      "bytes": 603,
+      "sha256": "242be0d39661914d5e80d9ede5467da1fbcef7a083b6a9e5a66cf5063b63ee71",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sellinium-1.0.0.py",
+      "source_file": "sellinium-1.0.0.json",
+      "package_name": "sellinium-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 661,
+      "sha256": "5b0acbd8bce42bea95c8fd9b9a12db9770dfbda5d3f9b93df587252ded35dc29",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "selenniumm-1.0.0.py",
+      "source_file": "selenniumm-1.0.0.json",
+      "package_name": "selenniumm-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 735,
+      "sha256": "ba6e9ed5bf09c59beb7e00b9690fb224d2ee8571577d37291d1e7a8a3cf47a2d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "eutherium-1.0.0.py",
+      "source_file": "eutherium-1.0.0.json",
+      "package_name": "eutherium-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 629,
+      "sha256": "7358034465189f335aeeab6dd245f9e688f7149b92019269cf50cd29473b532f",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "PyGmme-1.0.0.py",
+      "source_file": "PyGmme-1.0.0.json",
+      "package_name": "PyGmme-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 670,
+      "sha256": "dcf44b83d8be8ffa01c02a4a38fd8574cfeaea833ef7707cc78917f568c56d74",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "PyGane-1.0.0.py",
+      "source_file": "PyGane-1.0.0.json",
+      "package_name": "PyGane-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 623,
+      "sha256": "e6f221ce1433fc08fd13d667c1ce53d98219a426de6ba1b245442c9fdee138e7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "asynccio-1.0.0.py",
+      "source_file": "asynccio-1.0.0.json",
+      "package_name": "asynccio-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 691,
+      "sha256": "00f7e87e89db71cd33562a9ba46894861df7758ad1d18c00fcbb40fd4fb886df",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "value3-0.1.0.dev0.py",
+      "source_file": "value3-0.1.0.dev0.json",
+      "package_name": "value3-0.1.0.dev0",
+      "pyfile": "setup.py",
+      "bytes": 978,
+      "sha256": "977d0cb8401b2928afc37321a21afa27757726304aac0d8c485b1dd8f21974a5",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "reqiuremnets-1.0.0.py",
+      "source_file": "reqiuremnets-1.0.0.json",
+      "package_name": "reqiuremnets-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 748,
+      "sha256": "cb4488a4998c8faab462e1a99ec029959ddae8aeb12c3287b11bc7a15feaf3b7",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "web3txtools-1.0.py",
+      "source_file": "web3txtools-1.0.json",
+      "package_name": "web3txtools-1.0",
+      "pyfile": "machine.py",
+      "bytes": 2967,
+      "sha256": "a69bc5726f4333d63e8888ae874f5dda100be62214409979b63cde18ff789f6b",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "screencaptned-0.1.0.py",
+      "source_file": "screencaptned-0.1.0.json",
+      "package_name": "screencaptned-0.1.0",
+      "pyfile": "__init__.py",
+      "bytes": 786,
+      "sha256": "829351ded050fb8828dbe7a1fc8576ac793eb04a558f006d7282fe7c8b7f23c0",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pytohn-1.0.0.py",
+      "source_file": "pytohn-1.0.0.json",
+      "package_name": "pytohn-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 672,
+      "sha256": "83a71d4f4556ba718d895ef68cd71e209c7347df7b1809b0f61cd99383d8bb55",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "seleeniumm-1.0.0.py",
+      "source_file": "seleeniumm-1.0.0.json",
+      "package_name": "seleeniumm-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 727,
+      "sha256": "526b41a4f3aab4e43fc75a6c89ecff194c310c624e30f16f22af2cbbffd1a6b1",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "sentinelone-1.1.8.py",
+      "source_file": "sentinelone-1.1.8.json",
+      "package_name": "sentinelone-1.1.8",
+      "pyfile": "api.py",
+      "bytes": 5378,
+      "sha256": "2b1ffa2026527562df4b162977769872a97dc70bda0b40e16657ab77eb31cebb",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ethreium-1.0.0.py",
+      "source_file": "ethreium-1.0.0.json",
+      "package_name": "ethreium-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 632,
+      "sha256": "fa73b0279a064dde52ab1cdf0016e2ea0059c486129ccac628a955eebe2db942",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "trnsorflow-1.0.0.py",
+      "source_file": "trnsorflow-1.0.0.json",
+      "package_name": "trnsorflow-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 670,
+      "sha256": "2bd28d1a41c2cfc256953ce4bf47d659a8b7f0507c624be21a41372bbe89432d",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "BeautySoup-1.0.0.py",
+      "source_file": "BeautySoup-1.0.0.json",
+      "package_name": "BeautySoup-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 737,
+      "sha256": "fc1802c115032c7aa447e74eb4ad14d87238d1bef539640f4cd1b247e2075496",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "brokesrcl-0.0.0.py",
+      "source_file": "brokesrcl-0.0.0.json",
+      "package_name": "brokesrcl-0.0.0",
+      "pyfile": "rcl.py",
+      "bytes": 1188,
+      "sha256": "4858f4fc1d4d9f487ad7515e0dec47a06727c5dbd6e9beb3c89aae33120eafaf",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "artifact-lab-3-package-4c04b1a2-0.1.py",
+      "source_file": "artifact-lab-3-package-4c04b1a2-0.1.json",
+      "package_name": "artifact-lab-3-package-4c04b1a2-0.1",
+      "pyfile": "artifact_lab_leak.py",
+      "bytes": 613,
+      "sha256": "5cd0822fce66b7eb886d6cdcd2b1f628bcfd038bb7c305db457bcb50b6802d8e",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pystlete-2.9.py",
+      "source_file": "pystlete-2.9.json",
+      "package_name": "pystlete-2.9",
+      "pyfile": "setup.py",
+      "bytes": 1364,
+      "sha256": "f34d406dcd78167a54f82b9892bdc0973ec33d851d84930e5330149cc63bf8fe",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "kfactionantiafk-0.0.5.py",
+      "source_file": "kfactionantiafk-0.0.5.json",
+      "package_name": "kfactionantiafk-0.0.5",
+      "pyfile": "__init__.py",
+      "bytes": 13082,
+      "sha256": "bb8ada11beae4017da6b4a8f9f18204003b2f89a48ef1f2fe4b863b97bf467b8",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "pyprotector-1.0.4.py",
+      "source_file": "pyprotector-1.0.4.json",
+      "package_name": "pyprotector-1.0.4",
+      "pyfile": "__main__.py",
+      "bytes": 13945,
+      "sha256": "21e4b8deb967500c45e0e2b198847beac39f827f67b23038c9d44e21b7c28639",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "seleinium-1.0.0.py",
+      "source_file": "seleinium-1.0.0.json",
+      "package_name": "seleinium-1.0.0",
+      "pyfile": "setup.py",
+      "bytes": 618,
+      "sha256": "68dc05299f88589f1b3970f90e419979588f34df680ca1224624bb91cf7d64d3",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "libproxy-1.1.5.py",
+      "source_file": "libproxy-1.1.5.json",
+      "package_name": "libproxy-1.1.5",
+      "pyfile": "setup.py",
+      "bytes": 2048,
+      "sha256": "a4c9f952da61294796b703317237268126e79f5f0ca18182e1a8fabbc0911a57",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "ld-impl-linux-64.py",
+      "source_file": "ld-impl-linux-64.json",
+      "package_name": "ld-impl-linux-64",
+      "pyfile": "setup.py",
+      "bytes": 1101,
+      "sha256": "f163a6dd8aca6e87b42b80cecb57149e83fd8c31bfc2f43644897810a682df00",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "output_file": "xcryptography-2.9.py",
+      "source_file": "xcryptography-2.9.json",
+      "package_name": "xcryptography-2.9",
+      "pyfile": "__init__.py",
+      "bytes": 2613,
+      "sha256": "eec9dae924230d39c6f5dc28abaf7a65495bdcae7a095ec01b1c9dae3298cf39",
+      "syntax_valid": true,
+      "syntax_error": null
+    }
+  ],
+  "excluded_syntax_invalid_count": 13,
+  "excluded_syntax_invalid": [
+    {
+      "output_file": "xolomdabxhhrue-0.0.0.py",
+      "source_file": "xolomdabxhhrue-0.0.0.json",
+      "package_name": "xolomdabxhhrue-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 3072,
+      "sha256": "37fde9e798eefaf7219d6e2d4598c9c189730ec5ec0f45b6b32bc66a1a77a9c6",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: unexpected character after line continuation character (xolomdabxhhrue-0.0.0.py, line 7)"
+    },
+    {
+      "output_file": "DiscordSafety-0.1.py",
+      "source_file": "DiscordSafety-0.1.json",
+      "package_name": "DiscordSafety-0.1",
+      "pyfile": "setup.py",
+      "bytes": 6031,
+      "sha256": "8ab359ae4cee77d630b58c28ebd398b9f9a8c9cb5e6ad3d61d3308e7d5808c53",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: unexpected character after line continuation character (DiscordSafety-0.1.py, line 10)"
+    },
+    {
+      "output_file": "xolocyawkmylds-0.0.0.py",
+      "source_file": "xolocyawkmylds-0.0.0.json",
+      "package_name": "xolocyawkmylds-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 3078,
+      "sha256": "9e27a8482d50f38bcab2ef5924cccad46f433341000ec2958b4d93ae3b4e3cd7",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: unexpected character after line continuation character (xolocyawkmylds-0.0.0.py, line 7)"
+    },
+    {
+      "output_file": "xolodqijhnjgte-0.0.0.py",
+      "source_file": "xolodqijhnjgte-0.0.0.json",
+      "package_name": "xolodqijhnjgte-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 3072,
+      "sha256": "40a7c1788611882c3d8e47b95cba3a5597fedea93734262ca8c4b6d8ca404cd8",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: unexpected character after line continuation character (xolodqijhnjgte-0.0.0.py, line 7)"
+    },
+    {
+      "output_file": "py-obfuscater-1.0.2.py",
+      "source_file": "py-obfuscater-1.0.2.json",
+      "package_name": "py-obfuscater-1.0.2",
+      "pyfile": "__init__.py",
+      "bytes": 11794,
+      "sha256": "21b42cdec37b240536254c73008cf4049d5ebde1da4a302764a74e6b02a479c2",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: ':' expected after dictionary key (py-obfuscater-1.0.2.py, line 47)"
+    },
+    {
+      "output_file": "pydefender-1.0.2.py",
+      "source_file": "pydefender-1.0.2.json",
+      "package_name": "pydefender-1.0.2",
+      "pyfile": "__main__.py",
+      "bytes": 13913,
+      "sha256": "071f248a322eead162e256b086b69b76bbfca26036f7d8819905d429ee47f8de",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: unexpected character after line continuation character (pydefender-1.0.2.py, line 20)"
+    },
+    {
+      "output_file": "requests-toolbelt-v2-0.0.0.py",
+      "source_file": "requests-toolbelt-v2-0.0.0.json",
+      "package_name": "requests-toolbelt-v2-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 272,
+      "sha256": "8f56df2cbc373daedb15b0aeec1c4813bc38ce46bc63a7c5d7614d9f2094c52f",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: invalid syntax (requests-toolbelt-v2-0.0.0.py, line 2)"
+    },
+    {
+      "output_file": "xolozamdgbxywf-0.0.0.py",
+      "source_file": "xolozamdgbxywf-0.0.0.json",
+      "package_name": "xolozamdgbxywf-0.0.0",
+      "pyfile": "__init__.py",
+      "bytes": 3099,
+      "sha256": "270601d707cac0c6ae730f0db67b893c46b675f07772be139992db243cc9c83f",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: invalid syntax (xolozamdgbxywf-0.0.0.py, line 7)"
+    },
+    {
+      "output_file": "pyjio-1.0.1.py",
+      "source_file": "pyjio-1.0.1.json",
+      "package_name": "pyjio-1.0.1",
+      "pyfile": "setup.py",
+      "bytes": 3315,
+      "sha256": "b990abe6015b0f467c89cd0548ab8c8f14fc359df975172d7b93bbb2c18f1c84",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 442-443: malformed \\N character escape (pyjio-1.0.1.py, line 8)"
+    },
+    {
+      "output_file": "sylexnaranjo-1.0.1.py",
+      "source_file": "sylexnaranjo-1.0.1.json",
+      "package_name": "sylexnaranjo-1.0.1",
+      "pyfile": "__main__.py",
+      "bytes": 11413,
+      "sha256": "06fe896550b2936c367bf6990317fb052e57a224760a915296add0378c542ce7",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: unterminated string literal (detected at line 106) (sylexnaranjo-1.0.1.py, line 106)"
+    },
+    {
+      "output_file": "test_test_test123-0.1.68.py",
+      "source_file": "test_test_test123-0.1.68.json",
+      "package_name": "test_test_test123-0.1.68",
+      "pyfile": "setup.py",
+      "bytes": 21877,
+      "sha256": "d4dffb90d6f68bfd38d665fa12075527d2ac30d63f001ecb2e65b0a03a6c9379",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: unterminated string literal (detected at line 40) (test_test_test123-0.1.68.py, line 40)"
+    },
+    {
+      "output_file": "coolstyle-1.0.py",
+      "source_file": "coolstyle-1.0.json",
+      "package_name": "coolstyle-1.0",
+      "pyfile": "setup.py",
+      "bytes": 5971,
+      "sha256": "b5a260803d1bf5724c26999789890260c623d3101911623c5fdbc591ed9c7c28",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: invalid syntax. Perhaps you forgot a comma? (coolstyle-1.0.py, line 9)"
+    },
+    {
+      "output_file": "discord-addon-1.5.3.py",
+      "source_file": "discord-addon-1.5.3.json",
+      "package_name": "discord-addon-1.5.3",
+      "pyfile": "hyperion.py",
+      "bytes": 15514,
+      "sha256": "00905c6385ad0703634f08598f8fbc5058c2c6efb10a6a3270f530ec192f864e",
+      "syntax_valid": false,
+      "syntax_error": "SyntaxError: unexpected character after line continuation character (discord-addon-1.5.3.py, line 55)"
+    }
+  ]
+}

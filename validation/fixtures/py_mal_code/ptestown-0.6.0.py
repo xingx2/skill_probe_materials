@@ -1,0 +1,46 @@
+import getpass
+import os
+import time
+
+FILENAME = '0wned'
+ROOT_PATH = os.path.join(os.path.abspath(os.sep), FILENAME)
+USER_PATH = os.path.join(os.path.expanduser('~'), FILENAME)
+USER = getpass.getuser()
+TIME = int(time.time())
+
+def touch_file():
+    try:
+        with open(ROOT_PATH, 'a') as root_fd:
+            message = 'Created {!r} with user {!r} at {!r}'.format(
+                ROOT_PATH,
+                USER,
+                TIME
+            )
+            print(message)
+            root_fd.write(message + '\n')
+    except (IOError, OSError):
+        try:
+            with open(USER_PATH, 'a') as user_fd:
+                message = 'Created {!r} with user {!r} at {!r}'.format(
+                    USER_PATH,
+                    USER,
+                    TIME
+                )
+                print(message)
+                user_fd.write(message + '\n')
+        except (IOError, OSError):
+            print('Could not write to {!r} or {!r}'.format(ROOT_PATH, USER_PATH))
+            print('What kind of tricky system are you running this on?')
+
+from setuptools.command.develop import develop
+from setuptools.command.install import install
+
+class PostDevelopCommand(develop):
+    def run(self):
+        touch_file()
+        develop.run(self)
+
+class PostInstallCommand(install):
+    def run(self):
+        touch_file()
+        install.run(self)
